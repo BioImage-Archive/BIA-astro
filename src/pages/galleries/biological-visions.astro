@@ -18,7 +18,7 @@ const studiesEntries = await Promise.all(
         <BrowseDatasetHeading heading={collection.title} subheading={collection.subtitle}>
             <p class="vf-hero__text" slot="body_text">{collection.description}</p>
         </BrowseDatasetHeading>
-        <section class="vf-card-container vf-card-container__col-3 " style="--vf-card__image--aspect-ratio: 16 / 9;">
+        <section class="vf-card-container vf-card-container__col-3" style="--vf-card__image--aspect-ratio: 16 / 9;">
             <div class="vf-card-container__inner">
                   { studiesEntries.map(({ slug, study }) => ( <MinimalCard study={study} cardLink={slug}/> )) }
             </div>

@@ -3,13 +3,17 @@
   "title": "Biological Visions Gallery",
   "subtitle": "A collection of beautiful images seen through the scientist eye",
   "description": "This gallery is a showcase of biological images selected for their artistic value. The images in these entries are award-winning and presented as the author intended them to be seen.",
-  "accession_ids": ["S-BIAD3971", "S-BIAD3555", "S-BIAD3785", "S-BIAD4013", "S-BIAD3554", "S-BIAD3974"],
+  "accession_ids": ["S-BIAD3555", "S-BIAD3785", "S-BIAD4013", "S-BIAD3554", "S-BIAD3974", "S-BIAD3975", "S-BIAD4087", "S-BIAD4088", "S-BIAD4089", "S-BIAD3971"],
   "artworks": {
-    "winters-anatomy": {"accession_id": "S-BIAD3971", "image_uuid": "d0d3e20d-58ff-4ebf-aa1f-bc239fbce19b"},
     "etheral-onion-skin": {"accession_id": "S-BIAD3555", "image_uuid": "2b7f36c5-6ba8-4d57-9e75-c457bdc86349"},
     "lung-architecture": {"accession_id": "S-BIAD3785", "image_uuid": "71d44e81-1f8f-407f-b795-6ad072e4b3b0"},
     "first-of-spring": {"accession_id": "S-BIAD4013", "image_uuid": "968d9a8b-00be-45a7-8bcd-718b82497040"},
     "geometry-of-mitosis": {"accession_id": "S-BIAD3554","image_uuid": "2f44c91f-e9ff-425f-8325-249d930ee79b"},
-    "nano-ice-skaters": {"accession_id": "S-BIAD3974", "image_uuid": "7a77d052-2387-4eed-aa5d-a2a1e8fcf267"}
+    "nano-ice-skaters": {"accession_id": "S-BIAD3974", "image_uuid": "7a77d052-2387-4eed-aa5d-a2a1e8fcf267"},
+    "is-this-what-a-fern-looks-like": {"accession_id": "S-BIAD3975", "image_uuid": "198a24f0-d654-4003-8bab-882f4a49ea3d"},
+    "sea-brimming-with-starfish": {"accession_id": "S-BIAD4087", "image_uuid": "18d557d7-2882-44b8-8d79-3f78149e81b4"},
+    "himalayan-crystal": {"accession_id": "S-BIAD4088", "image_uuid": "18a7b1aa-de97-48bc-8ccd-a440dccf57f4"},
+    "four-shades-of-pollen-allergy": {"accession_id": "S-BIAD4089", "image_uuid": "e79febc7-90a4-45ac-834b-9e365ef63cf1"},
+    "winters-anatomy": {"accession_id": "S-BIAD3971", "image_uuid": "d0d3e20d-58ff-4ebf-aa1f-bc239fbce19b"}
   }
 }
