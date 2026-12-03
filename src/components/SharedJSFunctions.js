@@ -325,10 +325,12 @@ export function generateParamString(baseURL, query, page, selectedFacets, pageSi
   for (const [facetKey, values] of Object.entries(selectedFacets ?? {})) {
     url.searchParams.delete(facetKey);
     url.searchParams.delete(`${facetKey}.eq`);
-    url.searchParams.delete(`${facetKey}.gt`);
-    url.searchParams.delete(`${facetKey}.gte`);
-    url.searchParams.delete(`${facetKey}.lt`);
-    url.searchParams.delete(`${facetKey}.lte`);
+    if (!isPageURL || values?.length) {
+      url.searchParams.delete(`${facetKey}.gt`);
+      url.searchParams.delete(`${facetKey}.gte`);
+      url.searchParams.delete(`${facetKey}.lt`);
+      url.searchParams.delete(`${facetKey}.lte`);
+    }
 
     if (!values?.length) continue;
 
@@ -353,7 +355,7 @@ export function generateParamString(baseURL, query, page, selectedFacets, pageSi
         url.searchParams.append(`${facetKey}.gte`, stringValue.slice(1));
       }
       else if (facetKey === "has_converted_image" && !isPageURL) {
-        url.searchParams.append(url.pathname.endsWith("image") ? "has.converted_image" : "has.thumbnail", "true");
+        url.searchParams.append(/\/image(?:\/grouped)?$/.test(url.pathname) ? "has.converted_image" : "has.thumbnail", "true");
       }
       else {
         const range = parseNumericRange(stringValue);

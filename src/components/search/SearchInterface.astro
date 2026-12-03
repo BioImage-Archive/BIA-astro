@@ -1,4 +1,5 @@
 ---
+import type { Image } from "../SharedInterface.astro";
 
 interface source {
   accession_id: string;
@@ -37,6 +38,35 @@ export interface PaginationData {
   page_size: number;
   total_pages: number;
   next_cursor?: string | null;
+}
+
+export interface DatasetImageGroup {
+  submission_dataset_uuid: string | null;
+  dataset_title: string | null;
+  matching_images: number;
+  matching_images_relation: "eq" | "gte";
+  images: Image[];
+}
+
+export interface StudyImageGroup {
+  accession_id: string;
+  study_title: string;
+  matching_images: number;
+  matching_images_relation: "eq" | "gte";
+  datasets: DatasetImageGroup[];
+}
+
+export interface GroupedPaginationData extends PaginationData {
+  total_studies: number;
+  total_studies_is_estimate: boolean;
+  next_cursor?: never;
+  total_images: number;
+}
+
+export interface GroupedImageResponse {
+  hits: StudyImageGroup[];
+  facets: Record<string, FacetData>;
+  pagination: GroupedPaginationData;
 }
 
 export type SelectedFacets = Record<string, string[]>;

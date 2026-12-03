@@ -1,0 +1,78 @@
+---
+import { studyImagesURL } from './image-grouping.mjs';
+import type { StudyImageGroup } from './SearchInterface.astro';
+import ImageCard from '../cards/BrowseImageCard.astro';
+import SearchResultsTable from './SearchResultsTable.astro';
+import SearchCompactCards from './SearchCompactCards.astro';
+
+interface Props {
+  group: StudyImageGroup;
+  view: string;
+  url: URL;
+  query: string;
+}
+const { group, view, url, query } = Astro.props;
+const displayedImages = group.datasets.reduce((total, dataset) => total + dataset.images.length, 0);
+const lowerBound = group.matching_images_relation === 'gte';
+---
+<section class="study-image-group" aria-label={`Images from ${group.accession_id}`}>
+  <header class="study-group-header">
+    <div>
+      <h2>{group.accession_id}</h2>
+      <h4>{group.study_title}</h4>
+    </div>
+    <div class="vf-grid vf-grid__col-2" style="width: 100%;">
+      <div style="min-width: 100%;">
+        <span>{lowerBound ? 'At least ' : ''}{group.matching_images.toLocaleString()} matching {group.matching_images === 1 ? 'image' : 'images'}</span>
+      </div>
+      <div style="min-width: 100%; text-align: right;">
+        {(group.matching_images > displayedImages || lowerBound) && (
+          <a class="vf-link study-images-link" href={studyImagesURL(url, group.accession_id)}>View all matching images in the study →</a>
+        )}
+      </div>
+    </div>
+  </header>
+  {group.datasets.map(dataset => (
+    <section class="dataset-image-group" data-dataset-uuid={dataset.submission_dataset_uuid} aria-label={dataset.dataset_title}>
+      <header class="study-group-header dataset-group-header">
+        <div style="min-width: 100%;">
+          <h5>{dataset.dataset_title}</h5>
+          <div class="vf-grid vf-grid__col-2" style="width: inherit;">
+            <div style="min-width: 100%;"><span>{dataset.matching_images_relation === 'gte' ? 'At least ' : ''}{dataset.matching_images.toLocaleString()} matching {dataset.matching_images === 1 ? 'image' : 'images'}</span></div>
+            <div style="min-width: 100%; text-align: right;">
+              {dataset.submission_dataset_uuid !== null && (dataset.matching_images > dataset.images.length || dataset.matching_images_relation === 'gte') && (
+                <a class="vf-link study-images-link" href={studyImagesURL(url, group.accession_id, dataset.submission_dataset_uuid)}>View all matching images in the dataset →</a>
+              )}
+            </div>
+          </div>
+        </div>
+      </header>
+      {view === 'table' ? (
+        <div class="study-group-table">
+          <SearchResultsTable images={dataset.images} resultType="image" query={query} />
+        </div>
+      ) : view === 'grid' ? (
+        <div class="grid-container"><div class="grid-inner">
+          {dataset.images.map(image => <SearchCompactCards result={image} resultType="image" />)}
+        </div></div>
+      ) : (
+        <div class="vf-card-container vf-card-container__col-4" style="--vf-card-container__inner--grid-gap: 0.5rem;">
+          <div class="vf-card-container__inner">
+            {dataset.images.map(image => <ImageCard image={image} query={query} highlight={image.highlight} imagePageRoot="image" />)}
+          </div>
+        </div>
+      )}
+    </section>
+  ))}
+</section>
+
+<style>
+  .study-image-group { margin-bottom: 1rem; border: 1px solid #aeaeae; padding: 0.75rem; }
+  .study-group-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.25rem; margin-bottom: 0.25rem; padding-bottom: 0.25rem; border-bottom: 1px solid #aeaeae; }
+  .dataset-image-group + .dataset-image-group { margin-top: 1rem; }
+  .study-group-header > div { min-width: 0; max-width: 100%; }
+  .dataset-group-header h4 { margin: 0 0 0.25rem; overflow-wrap: anywhere; }
+  .study-group-header h2 { margin: 0 0 0.25rem; overflow-wrap: anywhere; }
+  .study-group-header span { color: #52636c; font-size: 0.9rem; }
+  .study-group-table { overflow-x: auto; }
+</style>

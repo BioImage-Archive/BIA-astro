@@ -1,5 +1,7 @@
 ---
-const { results, resultType, query, cardImageOverride } = Astro.props;
+const { results: searchResults, images, resultType, query, cardImageOverride } = Astro.props;
+// The table also accepts plain image previews from nested grouped results.
+const results = images ? images.map(image => ({ _source: image })) : searchResults;
 import { highlightOrganism,  getStudyImage, getThumbnail, getInteractiveImageRepresentation, formatPhysicalDimensions, formatPixelDimensions, getSimpleAttributeValue, highlightLinks, applyHighlight, formatHighlightedList } from "../SharedJSFunctions.js";
 import  HighlightedText  from "../HighlightedText.astro";
 

@@ -1,19 +1,20 @@
 ---
-const { paginationData, displayPage: displayPageProp } = Astro.props;
+const { paginationData, numberedOnly = false, estimated = false, resultCount = 0, displayPage: displayPageProp } = Astro.props;
 const current_page = paginationData.page;
-const total_pages = paginationData.total_pages;
 const page_size = paginationData.page_size;
-const next_cursor = paginationData.next_cursor;
-const url = new URL(Astro.request.url);
-const current_cursor = url.searchParams.get("cursor");
+// An estimated last page is not a hard stop when it still returned a full page.
+const total_pages = Math.max(1, paginationData.total_pages || 1);
+const next_cursor = numberedOnly ? null : paginationData.next_cursor;
+const url = Astro.props.url ?? new URL(Astro.request.url);
+const current_cursor = numberedOnly ? null : url.searchParams.get("cursor");
 const max_result_window = 10000;
 const max_window_page = Math.max(1, Math.floor(max_result_window / page_size));
 const capped_page = Math.min(total_pages, max_window_page);
-const has_cursor_pagination = total_pages > capped_page;
+const has_cursor_pagination = !numberedOnly && total_pages > capped_page;
 const display_page = Number(displayPageProp) || (current_cursor ? capped_page + 1 : (current_page || capped_page));
 
 function buildPageURL(targetPage: number, cursor?: string | null) {
-  const nextURL = new URL(Astro.request.url);
+  const nextURL = new URL(url);
   if (cursor) {
     nextURL.searchParams.set("cursor", cursor);
     nextURL.searchParams.set("pagination.page", String(targetPage));
@@ -25,7 +26,7 @@ function buildPageURL(targetPage: number, cursor?: string | null) {
 }
 
 function buildDisplayURL() {
-  const nextURL = new URL(Astro.request.url);
+  const nextURL = new URL(url);
   nextURL.searchParams.delete("pagination.page");
   nextURL.searchParams.delete("cursor");
   return `${nextURL.pathname}${nextURL.search}${nextURL.hash}`;
@@ -121,7 +122,7 @@ const showCursorTailEllipsis =
     <ul class="vf-pagination__list | vf-list vf-list--inline">
     <li class="vf-pagination__item vf-pagination__item--previous-page">
       {previousHref
-        ? <a href={buildDisplayURL()} data-fetch-url={previousHref} data-nav-state={JSON.stringify({ page: display_page - 1 })}>Previous</a>
+        ? <a href={numberedOnly ? previousHref : buildDisplayURL()} data-fetch-url={previousHref} data-nav-state={JSON.stringify({ page: display_page - 1 })}>Previous</a>
         : <span>Previous</span>}
     </li>
     {renderedItems.map((item) => (
@@ -137,7 +138,7 @@ const showCursorTailEllipsis =
         ) : current_cursor && Number(item) < display_page && Number(item) > capped_page ? (
           ""
         ) : (
-          <a href={buildDisplayURL()} data-fetch-url={buildPageURL(Number(item))} data-nav-state={JSON.stringify({ page: Number(item) })}>{item}</a>
+          <a href={numberedOnly ? buildPageURL(Number(item)) : buildDisplayURL()} data-fetch-url={buildPageURL(Number(item))} data-nav-state={JSON.stringify({ page: Number(item) })}>{item}</a>
         )}
       </li>
     ))}
@@ -153,12 +154,11 @@ const showCursorTailEllipsis =
     )}
     <li class="vf-pagination__item vf-pagination__item--next-page">
       {nextPageHref
-        ? <a href={buildDisplayURL()} data-fetch-url={nextPageHref} data-cursor-page={String(display_page + 1)} data-nav-state={JSON.stringify({ cursorPage: display_page + 1, cursorTrail: current_cursor ? [current_cursor] : [] })}>Next</a>
+        ? <a href={numberedOnly ? nextPageHref : buildDisplayURL()} data-fetch-url={nextPageHref} data-cursor-page={String(display_page + 1)} data-nav-state={JSON.stringify({ cursorPage: display_page + 1, cursorTrail: current_cursor ? [current_cursor] : [] })}>Next</a>
         : <span>Next</span>}
     </li>
     </ul>
 </nav>
-
 <style>
   .vf-pagination :global(.vf-pagination__list) {
     display: flex;
