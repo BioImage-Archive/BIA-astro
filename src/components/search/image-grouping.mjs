@@ -2,7 +2,8 @@ export const STUDY_RESULT_LIMIT = 10000;
 export const GROUPED_PAGE_SIZE_LIMIT = 50;
 
 export function isGroupedImageURL(url) {
-    return url.pathname.endsWith('/images') && url.searchParams.get('group_by_study') !== 'false';
+    return /\/images\/?$/.test(url.pathname)
+        && url.searchParams.get('group_by_study') !== 'false';
 }
 
 export function resetSearchPagination(url) {

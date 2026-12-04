@@ -567,7 +567,11 @@ function initSearchResultsShell(root = document) {
 document.addEventListener("submit", (event) => {
     const form = event.target;
     if (!(form instanceof HTMLFormElement)) return;
-    if (form.id === "searchForm" && new URL(form.action).pathname.endsWith("/images") && window.location.pathname.endsWith("/images")) {
+    if (
+        form.id === "searchForm" &&
+        /\/images\/?$/.test(new URL(form.action).pathname) &&
+        /\/images\/?$/.test(window.location.pathname)
+    ) {
       event.preventDefault();
       const url = resetSearchPagination(new URL(window.location.href));
       url.searchParams.set("query", String(new FormData(form).get("query") || ""));
@@ -612,8 +616,24 @@ document.addEventListener("click", (event) => {
       return;
 }
 
-    const link = target.closest(".facet-remove-btn, .vf-pagination a, .study-images-link");
+    const link = target.closest(
+        ".facet-remove-btn, .vf-pagination a, .study-images-link"
+    );
     if (!(link instanceof HTMLAnchorElement)) return;
+
+    // Preserve browser behaviour for modified clicks and special links.
+    if (
+        event.defaultPrevented ||
+        event.button !== 0 ||
+        event.metaKey ||
+        event.ctrlKey ||
+        event.shiftKey ||
+        event.altKey ||
+        (link.target && link.target.toLowerCase() !== "_self") ||
+        link.hasAttribute("download")
+    ) {
+        return;
+    }
 
     const fetchURL = link.dataset.fetchUrl || link.href;
     const url = new URL(fetchURL, window.location.origin);
