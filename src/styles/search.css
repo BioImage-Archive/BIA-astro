@@ -230,6 +230,11 @@
   color: #fff;
 }
 
+#search-results-shell #card-view .vf-card-container__inner {
+  grid-template-columns:
+    repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+}
+
 @media (max-width: 767px) {
   .toolbar-selects {
     row-gap: 0.5rem;
