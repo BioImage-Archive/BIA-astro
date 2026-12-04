@@ -32,11 +32,13 @@ const lowerBound = group.matching_images_relation === 'gte';
       </div>
     </div>
   </header>
-  {group.datasets.map(dataset => (
-    <section class="dataset-image-group" data-dataset-uuid={dataset.submission_dataset_uuid} aria-label={dataset.dataset_title}>
+  {group.datasets.map(dataset => {
+    const datasetTitle = dataset.dataset_title?.trim() || (dataset.submission_dataset_uuid ? "Untitled dataset" : "Unassigned dataset");
+    return (
+    <section class="dataset-image-group" data-dataset-uuid={dataset.submission_dataset_uuid ?? "unassigned"} aria-label={datasetTitle}>
       <header class="study-group-header dataset-group-header">
         <div style="min-width: 100%;">
-          <h5>{dataset.dataset_title}</h5>
+          <h5>{datasetTitle}</h5>
           <div class="vf-grid vf-grid__col-2" style="width: inherit;">
             <div style="min-width: 100%;"><span>{dataset.matching_images_relation === 'gte' ? 'At least ' : ''}{dataset.matching_images.toLocaleString()} matching {dataset.matching_images === 1 ? 'image' : 'images'}</span></div>
             <div style="min-width: 100%; text-align: right;">
@@ -53,7 +55,7 @@ const lowerBound = group.matching_images_relation === 'gte';
         </div>
       ) : view === 'grid' ? (
         <div class="grid-container"><div class="grid-inner">
-          {dataset.images.map(image => <SearchCompactCards result={image} resultType="image" />)}
+          {dataset.images.map(image => <SearchCompactCards result={image} resultType="image" highlight={image.highlight} />)}
         </div></div>
       ) : (
         <div class="vf-card-container vf-card-container__col-4" style="--vf-card-container__inner--grid-gap: 0.5rem;">
@@ -63,7 +65,7 @@ const lowerBound = group.matching_images_relation === 'gte';
         </div>
       )}
     </section>
-  ))}
+  ); })}
 </section>
 
 <style>

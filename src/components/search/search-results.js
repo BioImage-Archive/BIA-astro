@@ -1,4 +1,4 @@
-import { isGroupedImageURL, resetSearchPagination } from "./image-grouping.mjs";
+import { clampGroupedPageSize, isGroupedImageURL, resetSearchPagination } from "./image-grouping.mjs";
 
 const SHELL_ID = "search-results-shell";
 let activeSearchNavigation = 0;
@@ -165,10 +165,12 @@ function syncPaginatedResults(root = document, state = history.state || {}) {
     const end = shell.dataset.grouped === "true" ? start + resultsCount - 1 : Math.min(start + resultsCount - 1, totalResults);
     const unit = shell.dataset.grouped === "true" ? "grouped results" : "results";
     const totalImages = shell.dataset.grouped === "true" ? Number(shell.dataset.totalImages || "0") : 0;
-    label.textContent = `${start} - ${end} of ${totalResults} ${unit} ${totalImages > 0 ? `(${totalImages} images)` : ""}`;
+    const approximate = shell.dataset.grouped === "true" && shell.dataset.estimated === "true" ? "approximately " : "";
+    label.textContent = `${start} - ${end} of ${approximate}${totalResults} ${unit} ${totalImages > 0 ? `(${totalImages} images)` : ""}`;
 }
 
 async function navigateSearch(url, { push = true, state = {} } = {}) {
+    clampGroupedPageSize(url);
     const navigationId = ++activeSearchNavigation;
     const currentShell = document.getElementById(SHELL_ID);
     if (!currentShell) {
@@ -193,6 +195,7 @@ async function navigateSearch(url, { push = true, state = {} } = {}) {
       if (!nextShell) throw new Error(`Could not find #${SHELL_ID} in fetched page`);
       if (navigationId !== activeSearchNavigation) return;
 
+      const selectedView = currentShell.querySelector('input[name="view"]:checked')?.value || 'card-view';
       currentShell.replaceWith(nextShell);
       document.title = nextDocument.title;
 
@@ -201,6 +204,11 @@ async function navigateSearch(url, { push = true, state = {} } = {}) {
       }
 
       initSearchResultsShell(nextShell);
+      const viewRadio = nextShell.querySelector(`input[name="view"][value="${selectedView}"]`);
+      if (viewRadio) {
+        viewRadio.checked = true;
+        toggleView(selectedView);
+      }
     } catch (error) {
       console.error(error);
       window.location.href = url.toString();
@@ -228,6 +236,7 @@ function getSearchURLFromForm(form) {
       key !== "pagination.page_size" &&
       key !== "cursor" &&
       key !== "group_by_study" &&
+      key !== "return_to_grouped" &&
       key !== "sort_by" &&
       key !== "sort_order" &&
       key !== "sort_source"
@@ -501,6 +510,7 @@ function initGroupingToggle(root) {
     root.querySelector("#groupedImagesToggle")?.addEventListener("change", (event) => {
       const url = new URL(window.location.href);
       url.searchParams.set("group_by_study", String(event.target.checked));
+      url.searchParams.delete("return_to_grouped");
       url.searchParams.delete("group_by");
       navigateSearch(resetSearchPagination(url));
     });

@@ -3,7 +3,11 @@ const { paginationData, numberedOnly = false, estimated = false, resultCount = 0
 const current_page = paginationData.page;
 const page_size = paginationData.page_size;
 // An estimated last page is not a hard stop when it still returned a full page.
-const total_pages = Math.max(1, paginationData.total_pages || 1);
+const total_pages = numberedOnly && estimated
+  ? resultCount < page_size
+    ? Math.max(1, current_page)
+    : Math.max(1, paginationData.total_pages || 1, current_page + 1)
+  : Math.max(1, paginationData.total_pages || 1);
 const next_cursor = numberedOnly ? null : paginationData.next_cursor;
 const url = Astro.props.url ?? new URL(Astro.request.url);
 const current_cursor = numberedOnly ? null : url.searchParams.get("cursor");

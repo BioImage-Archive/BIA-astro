@@ -325,7 +325,7 @@ export function generateParamString(baseURL, query, page, selectedFacets, pageSi
   for (const [facetKey, values] of Object.entries(selectedFacets ?? {})) {
     url.searchParams.delete(facetKey);
     url.searchParams.delete(`${facetKey}.eq`);
-    if (!isPageURL || values?.length) {
+    if (!isPageURL) {
       url.searchParams.delete(`${facetKey}.gt`);
       url.searchParams.delete(`${facetKey}.gte`);
       url.searchParams.delete(`${facetKey}.lt`);
@@ -591,7 +591,7 @@ export function highlightLinks(baseUrl, highlightObj, query, limit = 8) {
   if (!query ){ return baseUrl}
   const vals = Object.values(highlightObj || {}).flat();
   const uniq = [...new Set(vals)].slice(0, limit);
-  return uniq.flatMap(h => ({ text: h[0]?.replace(/__HIT__|__\/HIT__/g, "").trim(), url: textFragmentLink(baseUrl, h, query) }))?.[0]?.["url"];
+  return uniq.flatMap(h => ({ text: h[0]?.replace(/__HIT__|__\/HIT__/g, "").trim(), url: textFragmentLink(baseUrl, h, query) }))?.[0]?.["url"] ?? baseUrl;
 }
 
 const EMPIAR_HEADERS_BASE_URL = "https://ftp.ebi.ac.uk/pub/databases/emtest/empiar/headers";
