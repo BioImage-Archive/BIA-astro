@@ -55,6 +55,7 @@ export interface Image {
   specimen_track_position?: "internal" | "terminal" | "segmentation";
   upstream_image_uuids?: string[];
   segmentation_image_uuids?: string[];
+  highlight?: {[key: string]: string[];};
 }
 
 export interface SpecimenInfo {

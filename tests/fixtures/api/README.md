@@ -26,3 +26,9 @@ Keep tests offline. To refresh a snapshot, replace it with a complete captured
 response, update its provenance and review the affected assertions. Keep small
 synthetic inputs for boundaries absent from these captures, such as malformed
 identifiers and escaping; identify them as synthetic in the owning test.
+
+`browse-image-grouped-response.json` preserves the user-supplied nested study →
+dataset → image response. It is an offline contract fixture supplied in this
+session, not a capture listed in `provenance.json`. Boundary cases derived from
+it (repeated titles, null dataset UUIDs, and approximate totals) are synthetic
+and created explicitly in the rendering tests.

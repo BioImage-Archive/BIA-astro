@@ -1,8 +1,14 @@
+import { clampGroupedPageSize, isGroupedImageURL, resetSearchPagination } from "./image-grouping.mjs";
+
 const SHELL_ID = "search-results-shell";
 let activeSearchNavigation = 0;
 
 function buildCleanHistoryURL(url) {
     const nextURL = new URL(url.toString(), window.location.origin);
+    if (isGroupedImageURL(nextURL)) {
+      nextURL.searchParams.delete("cursor");
+      return nextURL;
+    }
     nextURL.searchParams.delete("pagination.page");
     nextURL.searchParams.delete("cursor");
     nextURL.searchParams.delete("page");
@@ -151,16 +157,20 @@ function syncPaginatedResults(root = document, state = history.state || {}) {
     const hasCursor = shell.dataset.hasCursor === "true";
     const currentPage = Number(shell.dataset.currentPage || "1");
     const shellDisplayPage = Number(shell.dataset.displayPage || currentPage || cappedPage + 1);
-    const displayPage = hasCursor
+    const displayPage = shell.dataset.grouped === "true" ? currentPage : hasCursor
       ? Number(state?.cursorPage || shellDisplayPage)
       : Number(state?.page || currentPage);
     if (resultsCount === 0) return;
     const start = ((displayPage - 1) * pageSize) + 1;
-    const end = Math.min(start + resultsCount - 1, totalResults);
-    label.textContent = `${start} - ${end} of ${totalResults} results`;
+    const end = shell.dataset.grouped === "true" ? start + resultsCount - 1 : Math.min(start + resultsCount - 1, totalResults);
+    const unit = shell.dataset.grouped === "true" ? "grouped results" : "results";
+    const totalImages = shell.dataset.grouped === "true" ? Number(shell.dataset.totalImages || "0") : 0;
+    const approximate = shell.dataset.grouped === "true" && shell.dataset.estimated === "true" ? "approximately " : "";
+    label.textContent = `${start} - ${end} of ${approximate}${totalResults} ${unit} ${totalImages > 0 ? `(${totalImages} images)` : ""}`;
 }
 
 async function navigateSearch(url, { push = true, state = {} } = {}) {
+    clampGroupedPageSize(url);
     const navigationId = ++activeSearchNavigation;
     const currentShell = document.getElementById(SHELL_ID);
     if (!currentShell) {
@@ -169,6 +179,7 @@ async function navigateSearch(url, { push = true, state = {} } = {}) {
     }
 
     currentShell.classList.add("is-loading");
+    currentShell.setAttribute("aria-busy", "true");
 
     try {
       const response = await fetch(url.toString(), {
@@ -184,6 +195,7 @@ async function navigateSearch(url, { push = true, state = {} } = {}) {
       if (!nextShell) throw new Error(`Could not find #${SHELL_ID} in fetched page`);
       if (navigationId !== activeSearchNavigation) return;
 
+      const selectedView = currentShell.querySelector('input[name="view"]:checked')?.value || 'card-view';
       currentShell.replaceWith(nextShell);
       document.title = nextDocument.title;
 
@@ -192,12 +204,18 @@ async function navigateSearch(url, { push = true, state = {} } = {}) {
       }
 
       initSearchResultsShell(nextShell);
+      const viewRadio = nextShell.querySelector(`input[name="view"][value="${selectedView}"]`);
+      if (viewRadio) {
+        viewRadio.checked = true;
+        toggleView(selectedView);
+      }
     } catch (error) {
       console.error(error);
       window.location.href = url.toString();
     } finally {
       if (navigationId === activeSearchNavigation) {
         document.getElementById(SHELL_ID)?.classList.remove("is-loading");
+        document.getElementById(SHELL_ID)?.setAttribute("aria-busy", "false");
       }
     }
 }
@@ -217,6 +235,8 @@ function getSearchURLFromForm(form) {
       key !== "pagination.page" &&
       key !== "pagination.page_size" &&
       key !== "cursor" &&
+      key !== "group_by_study" &&
+      key !== "return_to_grouped" &&
       key !== "sort_by" &&
       key !== "sort_order" &&
       key !== "sort_source"
@@ -228,7 +248,7 @@ function getSearchURLFromForm(form) {
       url.searchParams.delete("sort_source");
     }
 
-    return url;
+    return resetSearchPagination(url);
 }
 
 function submitFacetsForm() {
@@ -432,9 +452,9 @@ function initViewControls(root) {
         });
 
   window.setGridColumns = function(columns) {
-    const gridInner = document.querySelector('.grid-inner');
-    if (gridInner) {
-        gridInner.style.gridTemplateColumns = `repeat(${columns}, 1fr)`;
+    const grids = document.querySelectorAll('.grid-inner');
+    if (grids.length) {
+        grids.forEach(grid => grid.style.gridTemplateColumns = `repeat(${columns}, 1fr)`);
         
         const sizeBars = document.querySelectorAll('.compact-size-bar');
         const icons = document.querySelectorAll('.icon-container');
@@ -486,13 +506,21 @@ function initFacetSections(root) {
     });
 }
 
+function initGroupingToggle(root) {
+    root.querySelector("#groupedImagesToggle")?.addEventListener("change", (event) => {
+      const url = new URL(window.location.href);
+      url.searchParams.set("group_by_study", String(event.target.checked));
+      url.searchParams.delete("return_to_grouped");
+      url.searchParams.delete("group_by");
+      navigateSearch(resetSearchPagination(url));
+    });
+}
+
 function initPageSize(root) {
     root.querySelector("#pageSize")?.addEventListener("change", (event) => {
       const url = new URL(window.location.href);
       url.searchParams.set("pagination.page_size", event.target.value);
-      url.searchParams.delete("pagination.page");
-      url.searchParams.delete("cursor");
-      navigateSearch(url);
+      navigateSearch(resetSearchPagination(url));
     });
 }
 
@@ -516,9 +544,7 @@ function initSortOptions(root) {
         url.searchParams.set("sort_source", "user");
       }
 
-      url.searchParams.delete("pagination.page");
-      url.searchParams.delete("cursor");
-      navigateSearch(url);
+      navigateSearch(resetSearchPagination(url));
     };
 
     sortBy?.addEventListener("change", updateSort);
@@ -530,6 +556,7 @@ function initSearchResultsShell(root = document) {
     initRangeFacets(root);
     initViewControls(root);
     initConvertedImageToggle(root);
+    initGroupingToggle(root);
     initFacetSections(root);
     initPageSize(root);
     initSortOptions(root);
@@ -539,7 +566,19 @@ function initSearchResultsShell(root = document) {
 
 document.addEventListener("submit", (event) => {
     const form = event.target;
-    if (!(form instanceof HTMLFormElement) || form.id !== "facets") return;
+    if (!(form instanceof HTMLFormElement)) return;
+    if (
+        form.id === "searchForm" &&
+        /\/images\/?$/.test(new URL(form.action).pathname) &&
+        /\/images\/?$/.test(window.location.pathname)
+    ) {
+      event.preventDefault();
+      const url = resetSearchPagination(new URL(window.location.href));
+      url.searchParams.set("query", String(new FormData(form).get("query") || ""));
+      navigateSearch(url);
+      return;
+    }
+    if (form.id !== "facets") return;
 
     event.preventDefault();
     navigateSearch(getSearchURLFromForm(form));
@@ -577,8 +616,24 @@ document.addEventListener("click", (event) => {
       return;
 }
 
-    const link = target.closest(".facet-remove-btn, .vf-pagination a");
+    const link = target.closest(
+        ".facet-remove-btn, .vf-pagination a, .study-images-link"
+    );
     if (!(link instanceof HTMLAnchorElement)) return;
+
+    // Preserve browser behaviour for modified clicks and special links.
+    if (
+        event.defaultPrevented ||
+        event.button !== 0 ||
+        event.metaKey ||
+        event.ctrlKey ||
+        event.shiftKey ||
+        event.altKey ||
+        (link.target && link.target.toLowerCase() !== "_self") ||
+        link.hasAttribute("download")
+    ) {
+        return;
+    }
 
     const fetchURL = link.dataset.fetchUrl || link.href;
     const url = new URL(fetchURL, window.location.origin);

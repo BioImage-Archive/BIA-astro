@@ -1,0 +1,6586 @@
+{
+"hits": [
+{
+"accession_id": "S-BIAD693",
+"study_title": "The phenotypic landscape of essential human genes - Secondary live cell screen",
+"matching_images": 10000,
+"matching_images_relation": "gte",
+"datasets": [
+{
+"submission_dataset_uuid": "50235a02-f983-4af8-ab4a-7a9f4136258a",
+"dataset_title": "Secondary live-cell pooled imaging CRISPR screen",
+"images": [
+{
+"uuid": "0002946e-46b1-4462-9d5b-de7a85991a8a",
+"additional_metadata": [],
+"label": "screenB/20200813_6W-LaC036/phenotype/images/input/20X_A2_mCherry_Site-81.tif",
+"representation": [],
+"total_physical_size_x": 75.184,
+"total_physical_size_y": 75.184,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD693",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2023-05-01",
+"study_title": "The phenotypic landscape of essential human genes - Secondary live cell screen",
+"dataset_title": "Secondary live-cell pooled imaging CRISPR screen",
+"total_size_in_bytes": 5046772821,
+"file_path": [
+"screenB/20200813_6W-LaC036/phenotype/images/input/20X_A2_mCherry_Site-81.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"fluorescence microscopy"
+],
+"annotation_type": null
+},
+{
+"uuid": "000aeb4c-f5b1-4863-8d33-1a1057155712",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "082ce680-d426-4c56-9980-3820e2a8df36"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"Plate": "20200815_6W-LaC038",
+"Dataset": "phenotype",
+"Cycle": "phenotype",
+"Acquisition": "mCherry",
+"Objective": "20X",
+"Well": "A2",
+"Site": 56,
+"Channel_1": "mCherry"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD693/000aeb4c-f5b1-4863-8d33-1a1057155712/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "screenB/20200815_6W-LaC038/phenotype/images/input/20X_A2_mCherry_Site-56.tif",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "d5afed59-0094-4d8b-ae4b-479d6fa9d782",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "000aeb4c-f5b1-4863-8d33-1a1057155712"
+}
+}
+],
+"image_format": ".tif",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD693/screenB/20200815_6W-LaC038/phenotype/images/input/20X_A2_mCherry_Site-56.tif"
+],
+"total_size_in_bytes": 4941631725,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "000aeb4c-f5b1-4863-8d33-1a1057155712"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "40d6f256-a523-4eca-8d04-d956e93281c6",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': 'd5afed59-0094-4d8b-ae4b-479d6fa9d782', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '16', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '256', '--tile-width', '256']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD693/000aeb4c-f5b1-4863-8d33-1a1057155712/40d6f256-a523-4eca-8d04-d956e93281c6.ome.zarr/0"
+],
+"total_size_in_bytes": 4469421444,
+"voxel_physical_size_x": 0.0254,
+"voxel_physical_size_y": 0.0254,
+"voxel_physical_size_z": 1,
+"size_x": 2960,
+"size_y": 2960,
+"size_z": 2,
+"size_c": 1,
+"size_t": 141,
+"image_viewer_setting": [],
+"representation_of_uuid": "000aeb4c-f5b1-4863-8d33-1a1057155712"
+}
+],
+"total_physical_size_x": 75.184,
+"total_physical_size_y": 75.184,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD693",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2023-05-01",
+"study_title": "The phenotypic landscape of essential human genes - Secondary live cell screen",
+"dataset_title": "Secondary live-cell pooled imaging CRISPR screen",
+"total_size_in_bytes": 4941631725,
+"file_path": [
+"screenB/20200815_6W-LaC038/phenotype/images/input/20X_A2_mCherry_Site-56.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"fluorescence microscopy"
+],
+"annotation_type": null
+},
+{
+"uuid": "000b484a-408d-41be-bed9-94c6a38586e5",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "40564380-a9cf-4ead-b136-e7a3cd9339f0"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"Plate": "20200816_6W-LaC039",
+"Dataset": "phenotype",
+"Cycle": "phenotype",
+"Acquisition": "mCherry",
+"Objective": "20X",
+"Well": "A2",
+"Site": 11,
+"Channel_1": "mCherry"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD693/000b484a-408d-41be-bed9-94c6a38586e5/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "screenB/20200816_6W-LaC039/phenotype/images/input/20X_A2_mCherry_Site-11.tif",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "467b23a2-a0e5-4e99-8fe5-f6aa63d9c4fd",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "000b484a-408d-41be-bed9-94c6a38586e5"
+}
+}
+],
+"image_format": ".tif",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD693/screenB/20200816_6W-LaC039/phenotype/images/input/20X_A2_mCherry_Site-11.tif"
+],
+"total_size_in_bytes": 4731349533,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "000b484a-408d-41be-bed9-94c6a38586e5"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "b7bdea71-cbba-4c33-a111-2b2b0287ae89",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': '467b23a2-a0e5-4e99-8fe5-f6aa63d9c4fd', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '16', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '256', '--tile-width', '256']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD693/000b484a-408d-41be-bed9-94c6a38586e5/b7bdea71-cbba-4c33-a111-2b2b0287ae89.ome.zarr/0"
+],
+"total_size_in_bytes": 4275864482,
+"voxel_physical_size_x": 0.0254,
+"voxel_physical_size_y": 0.0254,
+"voxel_physical_size_z": 1,
+"size_x": 2960,
+"size_y": 2960,
+"size_z": 2,
+"size_c": 1,
+"size_t": 135,
+"image_viewer_setting": [],
+"representation_of_uuid": "000b484a-408d-41be-bed9-94c6a38586e5"
+}
+],
+"total_physical_size_x": 75.184,
+"total_physical_size_y": 75.184,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD693",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2023-05-01",
+"study_title": "The phenotypic landscape of essential human genes - Secondary live cell screen",
+"dataset_title": "Secondary live-cell pooled imaging CRISPR screen",
+"total_size_in_bytes": 4731349533,
+"file_path": [
+"screenB/20200816_6W-LaC039/phenotype/images/input/20X_A2_mCherry_Site-11.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"fluorescence microscopy"
+],
+"annotation_type": null
+}
+],
+"matching_images": 10468,
+"matching_images_relation": "eq"
+}
+]
+},
+{
+"accession_id": "S-BIAD1201",
+"study_title": " Differential Talin Cleavage in Transformed and Non-Transformed Cells and Its Consequences",
+"matching_images": 251,
+"matching_images_relation": "eq",
+"datasets": [
+{
+"submission_dataset_uuid": "b128a052-5c69-4355-95ea-13f3f38daa96",
+"dataset_title": "A375P GRC(Talin Rod)",
+"images": [
+{
+"uuid": "0003c996-7d5d-400d-b10b-f73cf265cebd",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "c7f51789-f194-493f-9c95-344c78edffbd"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD1201/0003c996-7d5d-400d-b10b-f73cf265cebd/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "A375P_GRC(Talin Rod)/A375P_GRC_Grp2_0727_Cell6_LongTerm.tif",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "dcb5205d-51a8-441a-bc4f-4e94224506f7",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "0003c996-7d5d-400d-b10b-f73cf265cebd"
+}
+}
+],
+"image_format": ".tif",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD1201/A375P_GRC(Talin Rod)/A375P_GRC_Grp2_0727_Cell6_LongTerm.tif"
+],
+"total_size_in_bytes": 189852703,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "0003c996-7d5d-400d-b10b-f73cf265cebd"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "96b8945f-6fd5-422b-b944-30d6b08f5160",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': 'dcb5205d-51a8-441a-bc4f-4e94224506f7', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '16', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '256', '--tile-width', '256']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD1201/0003c996-7d5d-400d-b10b-f73cf265cebd/96b8945f-6fd5-422b-b944-30d6b08f5160.ome.zarr/0"
+],
+"total_size_in_bytes": 167422540,
+"voxel_physical_size_x": 1.5486701337261173e-7,
+"voxel_physical_size_y": 1.5486701337261173e-7,
+"voxel_physical_size_z": 1,
+"size_x": 512,
+"size_y": 512,
+"size_z": 1,
+"size_c": 2,
+"size_t": 181,
+"image_viewer_setting": [],
+"representation_of_uuid": "0003c996-7d5d-400d-b10b-f73cf265cebd"
+}
+],
+"total_physical_size_x": 0.0000792919108467772,
+"total_physical_size_y": 0.0000792919108467772,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD1201",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2024-06-07",
+"study_title": " Differential Talin Cleavage in Transformed and Non-Transformed Cells and Its Consequences",
+"dataset_title": "A375P GRC(Talin Rod)",
+"total_size_in_bytes": 189852703,
+"file_path": [
+"A375P_GRC(Talin Rod)/A375P_GRC_Grp2_0727_Cell6_LongTerm.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"FRAP",
+"TIRF"
+],
+"annotation_type": null
+},
+{
+"uuid": "0361d5b0-2f08-4d9e-85db-c3bdfdda83fe",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "52b86ae7-f1ef-4818-ba8f-73ce24eaf0a4"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD1201/0361d5b0-2f08-4d9e-85db-c3bdfdda83fe/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "A375P_GRC(Talin Rod)/A375P_GRC_Grp2_0727_Cell4.tif",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "0ecfe0ee-4f86-4cac-983f-03c9793b0096",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "0361d5b0-2f08-4d9e-85db-c3bdfdda83fe"
+}
+}
+],
+"image_format": ".tif",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD1201/A375P_GRC(Talin Rod)/A375P_GRC_Grp2_0727_Cell4.tif"
+],
+"total_size_in_bytes": 183039471,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "0361d5b0-2f08-4d9e-85db-c3bdfdda83fe"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "dd585079-600a-45d6-bea7-81f7c04781d4",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': '0ecfe0ee-4f86-4cac-983f-03c9793b0096', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '16', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '256', '--tile-width', '256']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD1201/0361d5b0-2f08-4d9e-85db-c3bdfdda83fe/dd585079-600a-45d6-bea7-81f7c04781d4.ome.zarr/0"
+],
+"total_size_in_bytes": 162100663,
+"voxel_physical_size_x": 1.5486701337261173e-7,
+"voxel_physical_size_y": 1.5486701337261173e-7,
+"voxel_physical_size_z": 1,
+"size_x": 321,
+"size_y": 350,
+"size_z": 1,
+"size_c": 2,
+"size_t": 407,
+"image_viewer_setting": [],
+"representation_of_uuid": "0361d5b0-2f08-4d9e-85db-c3bdfdda83fe"
+}
+],
+"total_physical_size_x": 0.000049712311292608364,
+"total_physical_size_y": 0.000054203454680414104,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD1201",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2024-06-07",
+"study_title": " Differential Talin Cleavage in Transformed and Non-Transformed Cells and Its Consequences",
+"dataset_title": "A375P GRC(Talin Rod)",
+"total_size_in_bytes": 183039471,
+"file_path": [
+"A375P_GRC(Talin Rod)/A375P_GRC_Grp2_0727_Cell4.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"FRAP",
+"TIRF"
+],
+"annotation_type": null
+},
+{
+"uuid": "0bc63294-74f4-4aa0-a8b3-373162728dc3",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "94e3804b-4676-4848-bd63-86ffcb580b2c"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD1201/0bc63294-74f4-4aa0-a8b3-373162728dc3/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "A375P_GRC(Talin Rod)/A375P_GRC_Cell8.tif",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "9e5858f9-3f45-4968-aea1-60e703de09f0",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "0bc63294-74f4-4aa0-a8b3-373162728dc3"
+}
+}
+],
+"image_format": ".tif",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD1201/A375P_GRC(Talin Rod)/A375P_GRC_Cell8.tif"
+],
+"total_size_in_bytes": 426904105,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "0bc63294-74f4-4aa0-a8b3-373162728dc3"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "3d882c61-f711-4a50-a120-878f6c566cc1",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': '9e5858f9-3f45-4968-aea1-60e703de09f0', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '16', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '256', '--tile-width', '256']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD1201/0bc63294-74f4-4aa0-a8b3-373162728dc3/3d882c61-f711-4a50-a120-878f6c566cc1.ome.zarr/0"
+],
+"total_size_in_bytes": 452841715,
+"voxel_physical_size_x": 1.5486701337261173e-7,
+"voxel_physical_size_y": 1.5486701337261173e-7,
+"voxel_physical_size_z": 1,
+"size_x": 512,
+"size_y": 512,
+"size_z": 1,
+"size_c": 2,
+"size_t": 407,
+"image_viewer_setting": [],
+"representation_of_uuid": "0bc63294-74f4-4aa0-a8b3-373162728dc3"
+}
+],
+"total_physical_size_x": 0.0000792919108467772,
+"total_physical_size_y": 0.0000792919108467772,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD1201",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2024-06-07",
+"study_title": " Differential Talin Cleavage in Transformed and Non-Transformed Cells and Its Consequences",
+"dataset_title": "A375P GRC(Talin Rod)",
+"total_size_in_bytes": 426904105,
+"file_path": [
+"A375P_GRC(Talin Rod)/A375P_GRC_Cell8.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"FRAP",
+"TIRF"
+],
+"annotation_type": null
+}
+],
+"matching_images": 29,
+"matching_images_relation": "eq"
+},
+{
+"submission_dataset_uuid": "451de518-6683-427c-a889-ed411c716bc6",
+"dataset_title": "A375P-GTC",
+"images": [
+{
+"uuid": "00d2e0b3-d8d8-4ce9-b7bd-17dac3225467",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "01612d3d-ec13-4caa-ae4c-d718813c1073"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD1201/00d2e0b3-d8d8-4ce9-b7bd-17dac3225467/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "Upload/A375P_GTC_Cell5.tif",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "21d349cf-3459-4ade-bd83-38a4613c17eb",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "00d2e0b3-d8d8-4ce9-b7bd-17dac3225467"
+}
+}
+],
+"image_format": ".tif",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD1201/Upload/A375P_GTC_Cell5.tif"
+],
+"total_size_in_bytes": 426904103,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "00d2e0b3-d8d8-4ce9-b7bd-17dac3225467"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "cafedd6e-cba8-488e-a4c1-ebc1682944f0",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': '21d349cf-3459-4ade-bd83-38a4613c17eb', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '16', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '256', '--tile-width', '256']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD1201/00d2e0b3-d8d8-4ce9-b7bd-17dac3225467/cafedd6e-cba8-488e-a4c1-ebc1682944f0.ome.zarr/0"
+],
+"total_size_in_bytes": 381376089,
+"voxel_physical_size_x": 1.5486701337261173e-7,
+"voxel_physical_size_y": 1.5486701337261173e-7,
+"voxel_physical_size_z": 1,
+"size_x": 512,
+"size_y": 512,
+"size_z": 1,
+"size_c": 2,
+"size_t": 407,
+"image_viewer_setting": [],
+"representation_of_uuid": "00d2e0b3-d8d8-4ce9-b7bd-17dac3225467"
+}
+],
+"total_physical_size_x": 0.0000792919108467772,
+"total_physical_size_y": 0.0000792919108467772,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD1201",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2024-06-07",
+"study_title": " Differential Talin Cleavage in Transformed and Non-Transformed Cells and Its Consequences",
+"dataset_title": "A375P-GTC",
+"total_size_in_bytes": 426904103,
+"file_path": [
+"Upload/A375P_GTC_Cell5.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"FRAP",
+"TIRF"
+],
+"annotation_type": null
+},
+{
+"uuid": "04447f46-b5f0-4d88-9822-cadfb554af1e",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "f6b83fe0-2ade-4b48-a1cf-f9aec36fe95c"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD1201/04447f46-b5f0-4d88-9822-cadfb554af1e/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "Upload/A375P_GTC_Cell4.tif",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "6b8bfcfe-dcac-4b95-9bc0-f34f1d2d5f75",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "04447f46-b5f0-4d88-9822-cadfb554af1e"
+}
+}
+],
+"image_format": ".tif",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD1201/Upload/A375P_GTC_Cell4.tif"
+],
+"total_size_in_bytes": 426904103,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "04447f46-b5f0-4d88-9822-cadfb554af1e"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "80ed2f8e-85ec-4ec1-93f5-83fa631de8f7",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': '6b8bfcfe-dcac-4b95-9bc0-f34f1d2d5f75', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '16', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '256', '--tile-width', '256']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD1201/04447f46-b5f0-4d88-9822-cadfb554af1e/80ed2f8e-85ec-4ec1-93f5-83fa631de8f7.ome.zarr/0"
+],
+"total_size_in_bytes": 404228441,
+"voxel_physical_size_x": 1.5486701337261173e-7,
+"voxel_physical_size_y": 1.5486701337261173e-7,
+"voxel_physical_size_z": 1,
+"size_x": 512,
+"size_y": 512,
+"size_z": 1,
+"size_c": 2,
+"size_t": 407,
+"image_viewer_setting": [],
+"representation_of_uuid": "04447f46-b5f0-4d88-9822-cadfb554af1e"
+}
+],
+"total_physical_size_x": 0.0000792919108467772,
+"total_physical_size_y": 0.0000792919108467772,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD1201",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2024-06-07",
+"study_title": " Differential Talin Cleavage in Transformed and Non-Transformed Cells and Its Consequences",
+"dataset_title": "A375P-GTC",
+"total_size_in_bytes": 426904103,
+"file_path": [
+"Upload/A375P_GTC_Cell4.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"FRAP",
+"TIRF"
+],
+"annotation_type": null
+},
+{
+"uuid": "07d4fcca-ce1e-4c22-b06c-9ab856f44436",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "16f438cd-7545-4299-bf8b-e62d8fcc26b6"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD1201/07d4fcca-ce1e-4c22-b06c-9ab856f44436/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "Upload/20190705_A375P_siTLN1_GTC_Cell7.tif",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "247ebfd4-9707-425e-84c7-33eac5957792",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "07d4fcca-ce1e-4c22-b06c-9ab856f44436"
+}
+}
+],
+"image_format": ".tif",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD1201/Upload/20190705_A375P_siTLN1_GTC_Cell7.tif"
+],
+"total_size_in_bytes": 426906433,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "07d4fcca-ce1e-4c22-b06c-9ab856f44436"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "33235ab9-c1b4-4923-8f1d-3e282480f9f2",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': '247ebfd4-9707-425e-84c7-33eac5957792', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '16', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '256', '--tile-width', '256']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD1201/07d4fcca-ce1e-4c22-b06c-9ab856f44436/33235ab9-c1b4-4923-8f1d-3e282480f9f2.ome.zarr/0"
+],
+"total_size_in_bytes": 435370347,
+"voxel_physical_size_x": 1.5486701337261173e-7,
+"voxel_physical_size_y": 1.5486701337261173e-7,
+"voxel_physical_size_z": 1,
+"size_x": 512,
+"size_y": 512,
+"size_z": 1,
+"size_c": 2,
+"size_t": 407,
+"image_viewer_setting": [],
+"representation_of_uuid": "07d4fcca-ce1e-4c22-b06c-9ab856f44436"
+}
+],
+"total_physical_size_x": 0.0000792919108467772,
+"total_physical_size_y": 0.0000792919108467772,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD1201",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2024-06-07",
+"study_title": " Differential Talin Cleavage in Transformed and Non-Transformed Cells and Its Consequences",
+"dataset_title": "A375P-GTC",
+"total_size_in_bytes": 426906433,
+"file_path": [
+"Upload/20190705_A375P_siTLN1_GTC_Cell7.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"FRAP",
+"TIRF"
+],
+"annotation_type": null
+}
+],
+"matching_images": 33,
+"matching_images_relation": "eq"
+}
+]
+},
+{
+"accession_id": "S-BIAD3891",
+"study_title": "Non-random inter-speckle material transfer mediated by dynamic multiphase interchromatin connections",
+"matching_images": 454,
+"matching_images_relation": "eq",
+"datasets": [
+{
+"submission_dataset_uuid": "137dfdff-7af6-4dbe-84b7-e40d51bac2aa",
+"dataset_title": "Figure4",
+"images": [
+{
+"uuid": "00071e99-f6f7-43e1-9cb7-244f1d0a4c87",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "b417a035-8817-409d-af2e-9300bf186baf"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD3891/00071e99-f6f7-43e1-9cb7-244f1d0a4c87/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "Figure4/GSHD_fixed/ctrl_HCTGSHDJFX549_1_MMStack_Pos2.ome_cmle.ome.tiff",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "37b53539-e7a6-4eef-91b7-5b9915fa71b1",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "00071e99-f6f7-43e1-9cb7-244f1d0a4c87"
+}
+}
+],
+"image_format": ".tiff",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3891/Figure4/GSHD_fixed/ctrl_HCTGSHDJFX549_1_MMStack_Pos2.ome_cmle.ome.tiff"
+],
+"total_size_in_bytes": 113622166,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "00071e99-f6f7-43e1-9cb7-244f1d0a4c87"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "91595bf0-fc87-4927-a8e5-4c2d8614ee28",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': '37b53539-e7a6-4eef-91b7-5b9915fa71b1', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '16', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '256', '--tile-width', '256']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD3891/00071e99-f6f7-43e1-9cb7-244f1d0a4c87/91595bf0-fc87-4927-a8e5-4c2d8614ee28.ome.zarr/0"
+],
+"total_size_in_bytes": 123938275,
+"voxel_physical_size_x": 1.06e-7,
+"voxel_physical_size_y": 1.06e-7,
+"voxel_physical_size_z": 2e-7,
+"size_x": 512,
+"size_y": 512,
+"size_z": 36,
+"size_c": 3,
+"size_t": 1,
+"image_viewer_setting": [],
+"representation_of_uuid": "00071e99-f6f7-43e1-9cb7-244f1d0a4c87"
+}
+],
+"total_physical_size_x": 0.000054272,
+"total_physical_size_y": 0.000054272,
+"total_physical_size_z": 0.0000072,
+"accession_id": "S-BIAD3891",
+"licence_details": {
+"uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+"label": "CC0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg"
+},
+"study_release_date": "2026-08-16",
+"study_title": "Non-random inter-speckle material transfer mediated by dynamic multiphase interchromatin connections",
+"dataset_title": "Figure4",
+"total_size_in_bytes": 113622166,
+"file_path": [
+"Figure4/GSHD_fixed/ctrl_HCTGSHDJFX549_1_MMStack_Pos2.ome_cmle.ome.tiff"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"wide-field fluorescence microscopy",
+"fluorescence microscopy"
+],
+"annotation_type": null
+},
+{
+"uuid": "00ba0ba5-69af-4e72-9a93-4eaa9dba867e",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "8b83d1c4-e15c-4843-a576-da709b21abee"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD3891/00ba0ba5-69af-4e72-9a93-4eaa9dba867e/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "Figure4/GSHM_fixed/HCT116GSHMJF554fixed_25_MMStack_Default.ome_cmle.ome.tiff",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "7844045d-e150-4645-b6c3-296d2b1640e0",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "00ba0ba5-69af-4e72-9a93-4eaa9dba867e"
+}
+}
+],
+"image_format": ".tiff",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3891/Figure4/GSHM_fixed/HCT116GSHMJF554fixed_25_MMStack_Default.ome_cmle.ome.tiff"
+],
+"total_size_in_bytes": 97842346,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "00ba0ba5-69af-4e72-9a93-4eaa9dba867e"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "fd3f8672-8189-4898-b041-a5eb4e384f5a",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': '7844045d-e150-4645-b6c3-296d2b1640e0', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '16', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '256', '--tile-width', '256']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD3891/00ba0ba5-69af-4e72-9a93-4eaa9dba867e/fd3f8672-8189-4898-b041-a5eb4e384f5a.ome.zarr/0"
+],
+"total_size_in_bytes": 107779091,
+"voxel_physical_size_x": 1.06e-7,
+"voxel_physical_size_y": 1.06e-7,
+"voxel_physical_size_z": 2e-7,
+"size_x": 512,
+"size_y": 512,
+"size_z": 31,
+"size_c": 3,
+"size_t": 1,
+"image_viewer_setting": [],
+"representation_of_uuid": "00ba0ba5-69af-4e72-9a93-4eaa9dba867e"
+}
+],
+"total_physical_size_x": 0.000054272,
+"total_physical_size_y": 0.000054272,
+"total_physical_size_z": 0.0000062,
+"accession_id": "S-BIAD3891",
+"licence_details": {
+"uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+"label": "CC0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg"
+},
+"study_release_date": "2026-08-16",
+"study_title": "Non-random inter-speckle material transfer mediated by dynamic multiphase interchromatin connections",
+"dataset_title": "Figure4",
+"total_size_in_bytes": 97842346,
+"file_path": [
+"Figure4/GSHM_fixed/HCT116GSHMJF554fixed_25_MMStack_Default.ome_cmle.ome.tiff"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"wide-field fluorescence microscopy",
+"fluorescence microscopy"
+],
+"annotation_type": null
+},
+{
+"uuid": "05248cef-f081-4d73-a86e-22402521fc02",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "c0432705-b9b0-4897-9124-30a4cdfd7cf3"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD3891/05248cef-f081-4d73-a86e-22402521fc02/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "Figure4/GSHM_fixed/HCT116GSHMJF554fixed_6_MMStack_Default.ome_cmle.ome.tiff",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "2a3daaa6-7584-47c3-870d-756c85145a1a",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "05248cef-f081-4d73-a86e-22402521fc02"
+}
+}
+],
+"image_format": ".tiff",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3891/Figure4/GSHM_fixed/HCT116GSHMJF554fixed_6_MMStack_Default.ome_cmle.ome.tiff"
+],
+"total_size_in_bytes": 97842346,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "05248cef-f081-4d73-a86e-22402521fc02"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "881ab5d7-048a-453a-a0b5-9aca5b455d44",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': '2a3daaa6-7584-47c3-870d-756c85145a1a', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '16', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '256', '--tile-width', '256']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD3891/05248cef-f081-4d73-a86e-22402521fc02/881ab5d7-048a-453a-a0b5-9aca5b455d44.ome.zarr/0"
+],
+"total_size_in_bytes": 109378494,
+"voxel_physical_size_x": 1.06e-7,
+"voxel_physical_size_y": 1.06e-7,
+"voxel_physical_size_z": 2e-7,
+"size_x": 512,
+"size_y": 512,
+"size_z": 31,
+"size_c": 3,
+"size_t": 1,
+"image_viewer_setting": [],
+"representation_of_uuid": "05248cef-f081-4d73-a86e-22402521fc02"
+}
+],
+"total_physical_size_x": 0.000054272,
+"total_physical_size_y": 0.000054272,
+"total_physical_size_z": 0.0000062,
+"accession_id": "S-BIAD3891",
+"licence_details": {
+"uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+"label": "CC0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg"
+},
+"study_release_date": "2026-08-16",
+"study_title": "Non-random inter-speckle material transfer mediated by dynamic multiphase interchromatin connections",
+"dataset_title": "Figure4",
+"total_size_in_bytes": 97842346,
+"file_path": [
+"Figure4/GSHM_fixed/HCT116GSHMJF554fixed_6_MMStack_Default.ome_cmle.ome.tiff"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"wide-field fluorescence microscopy",
+"fluorescence microscopy"
+],
+"annotation_type": null
+}
+],
+"matching_images": 91,
+"matching_images_relation": "eq"
+},
+{
+"submission_dataset_uuid": "7ebd2116-3783-46a5-a1dd-ab29118e7813",
+"dataset_title": "Figure2",
+"images": [
+{
+"uuid": "00372364-f386-4524-96be-44349b5f611f",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "c4ff0f36-3da1-45ff-8d8a-8eae468c96c5"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD3891/00372364-f386-4524-96be-44349b5f611f/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "Figure2/GEM/SM8.tif",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "0926ba97-1bfa-472d-bb68-5e55097a2fd9",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "00372364-f386-4524-96be-44349b5f611f"
+}
+}
+],
+"image_format": ".tif",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3891/Figure2/GEM/SM8.tif"
+],
+"total_size_in_bytes": 603600200,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "00372364-f386-4524-96be-44349b5f611f"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "bb22fca2-b2aa-4b88-b495-e33e75e78f97",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': '0926ba97-1bfa-472d-bb68-5e55097a2fd9', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '1', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '1024', '--tile-width', '1024']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD3891/00372364-f386-4524-96be-44349b5f611f/bb22fca2-b2aa-4b88-b495-e33e75e78f97.ome.zarr/0"
+],
+"total_size_in_bytes": 392401391,
+"voxel_physical_size_x": 1,
+"voxel_physical_size_y": 1,
+"voxel_physical_size_z": 1,
+"size_x": 228,
+"size_y": 220,
+"size_z": 1,
+"size_c": 1,
+"size_t": 6000,
+"image_viewer_setting": [],
+"representation_of_uuid": "00372364-f386-4524-96be-44349b5f611f"
+}
+],
+"total_physical_size_x": null,
+"total_physical_size_y": null,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD3891",
+"licence_details": {
+"uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+"label": "CC0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg"
+},
+"study_release_date": "2026-08-16",
+"study_title": "Non-random inter-speckle material transfer mediated by dynamic multiphase interchromatin connections",
+"dataset_title": "Figure2",
+"total_size_in_bytes": 603600200,
+"file_path": [
+"Figure2/GEM/SM8.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"fluorescence microscopy"
+],
+"annotation_type": null
+},
+{
+"uuid": "00828e50-e515-4534-84e8-1a726a8f5fe5",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "507cbcdf-817c-476f-8a77-c2016816b639"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD3891/00828e50-e515-4534-84e8-1a726a8f5fe5/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "Figure2/SON_HS/SM20.tif",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "67e1723e-ec41-4c1a-886e-5927a805b4f9",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "00828e50-e515-4534-84e8-1a726a8f5fe5"
+}
+}
+],
+"image_format": ".tif",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3891/Figure2/SON_HS/SM20.tif"
+],
+"total_size_in_bytes": 882230816,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "00828e50-e515-4534-84e8-1a726a8f5fe5"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "14d36236-00ad-45a6-9f9e-b48f09c00ff9",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': '67e1723e-ec41-4c1a-886e-5927a805b4f9', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '1', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '1024', '--tile-width', '1024']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD3891/00828e50-e515-4534-84e8-1a726a8f5fe5/14d36236-00ad-45a6-9f9e-b48f09c00ff9.ome.zarr/0"
+],
+"total_size_in_bytes": 588521831,
+"voxel_physical_size_x": 5.3350120838023696e-8,
+"voxel_physical_size_y": 5.3350120838023696e-8,
+"voxel_physical_size_z": 1,
+"size_x": 274,
+"size_y": 268,
+"size_z": 1,
+"size_c": 1,
+"size_t": 6000,
+"image_viewer_setting": [],
+"representation_of_uuid": "00828e50-e515-4534-84e8-1a726a8f5fe5"
+}
+],
+"total_physical_size_x": 0.000014617933109618492,
+"total_physical_size_y": 0.000014297832384590351,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD3891",
+"licence_details": {
+"uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+"label": "CC0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg"
+},
+"study_release_date": "2026-08-16",
+"study_title": "Non-random inter-speckle material transfer mediated by dynamic multiphase interchromatin connections",
+"dataset_title": "Figure2",
+"total_size_in_bytes": 882230816,
+"file_path": [
+"Figure2/SON_HS/SM20.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"fluorescence microscopy"
+],
+"annotation_type": null
+},
+{
+"uuid": "01d6f509-3879-4b40-bb60-8c05c657f9c6",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "9c34b8c2-4c60-4891-9600-d0bedaa99adf"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD3891/01d6f509-3879-4b40-bb60-8c05c657f9c6/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "Figure2/SON_HS/SM7.tif",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "aa2a6530-866b-4fc9-b6f0-5a98c66a7730",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "01d6f509-3879-4b40-bb60-8c05c657f9c6"
+}
+}
+],
+"image_format": ".tif",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3891/Figure2/SON_HS/SM7.tif"
+],
+"total_size_in_bytes": 752726816,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "01d6f509-3879-4b40-bb60-8c05c657f9c6"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "332a8b75-7572-4fbd-a80a-e502069621dc",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': 'aa2a6530-866b-4fc9-b6f0-5a98c66a7730', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '1', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '1024', '--tile-width', '1024']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD3891/01d6f509-3879-4b40-bb60-8c05c657f9c6/332a8b75-7572-4fbd-a80a-e502069621dc.ome.zarr/0"
+],
+"total_size_in_bytes": 488125001,
+"voxel_physical_size_x": 5.3350120838023696e-8,
+"voxel_physical_size_y": 5.3350120838023696e-8,
+"voxel_physical_size_z": 1,
+"size_x": 290,
+"size_y": 216,
+"size_z": 1,
+"size_c": 1,
+"size_t": 6000,
+"image_viewer_setting": [],
+"representation_of_uuid": "01d6f509-3879-4b40-bb60-8c05c657f9c6"
+}
+],
+"total_physical_size_x": 0.000015471535043026873,
+"total_physical_size_y": 0.000011523626101013118,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD3891",
+"licence_details": {
+"uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+"label": "CC0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg"
+},
+"study_release_date": "2026-08-16",
+"study_title": "Non-random inter-speckle material transfer mediated by dynamic multiphase interchromatin connections",
+"dataset_title": "Figure2",
+"total_size_in_bytes": 752726816,
+"file_path": [
+"Figure2/SON_HS/SM7.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"fluorescence microscopy"
+],
+"annotation_type": null
+}
+],
+"matching_images": 140,
+"matching_images_relation": "eq"
+}
+]
+},
+{
+"accession_id": "S-BIAD703",
+"study_title": "An engineered SOX17 induces somatic to neural stem cell fate transition independently from pluripotency reprogramming manuscript.",
+"matching_images": 163,
+"matching_images_relation": "eq",
+"datasets": [
+{
+"submission_dataset_uuid": "c70c5ccd-4c96-4010-8b00-68c070d92278",
+"dataset_title": "SMT expt",
+"images": [
+{
+"uuid": "000a88b1-7bf8-4950-ad64-a221ce353ab9",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "3f7c0abf-e59c-4996-961c-f4a911767d69"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"Type": "Raw data",
+"Target protein mutation": "WT SOX17",
+"Fluorescent ligand": "Halo-JF549",
+"Acqustiion frame rate": "20ms",
+"Cell type": "HeLa"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD703/000a88b1-7bf8-4950-ad64-a221ce353ab9/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "Enhanced SOX17 Fig 5 raw data/sox17_R8_c5_fast.nd2",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "ade2edb1-77a0-4e09-b828-b0f908003755",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "000a88b1-7bf8-4950-ad64-a221ce353ab9"
+}
+}
+],
+"image_format": ".nd2",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD703/Enhanced SOX17 Fig 5 raw data/sox17_R8_c5_fast.nd2"
+],
+"total_size_in_bytes": 812318720,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "000a88b1-7bf8-4950-ad64-a221ce353ab9"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "85c5881a-143a-4cff-aaff-9d5c388ba598",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': 'ade2edb1-77a0-4e09-b828-b0f908003755', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '1', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '1024', '--tile-width', '1024']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD703/000a88b1-7bf8-4950-ad64-a221ce353ab9/85c5881a-143a-4cff-aaff-9d5c388ba598.ome.zarr/0"
+],
+"total_size_in_bytes": 512165894,
+"voxel_physical_size_x": 1.2850354090829598e-7,
+"voxel_physical_size_y": 1.2850354090829598e-7,
+"voxel_physical_size_z": 1,
+"size_x": 256,
+"size_y": 256,
+"size_z": 1,
+"size_c": 1,
+"size_t": 6000,
+"image_viewer_setting": [],
+"representation_of_uuid": "000a88b1-7bf8-4950-ad64-a221ce353ab9"
+}
+],
+"total_physical_size_x": 0.00003289690647252377,
+"total_physical_size_y": 0.00003289690647252377,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD703",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2023-05-17",
+"study_title": "An engineered SOX17 induces somatic to neural stem cell fate transition independently from pluripotency reprogramming manuscript.",
+"dataset_title": "SMT expt",
+"total_size_in_bytes": 812318720,
+"file_path": [
+"Enhanced SOX17 Fig 5 raw data/sox17_R8_c5_fast.nd2"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"single molecule tracking",
+"HILO illumination"
+],
+"annotation_type": null
+},
+{
+"uuid": "0088b4b5-5d20-49a9-90c7-1a05706d68ca",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "a0fcbd64-8e79-4049-a862-8d636d448e47"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"Type": "Raw data",
+"Target protein mutation": "SOX2",
+"Fluorescent ligand": "Halo-JF549",
+"Acqustiion frame rate": "500ms",
+"Cell type": "HeLa"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD703/0088b4b5-5d20-49a9-90c7-1a05706d68ca/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "Enhanced SOX17 Fig 5 raw data/sox2_R6_C4_slow.nd2",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "63ce1f39-5af0-4f3e-ba07-14afeac44e37",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "0088b4b5-5d20-49a9-90c7-1a05706d68ca"
+}
+}
+],
+"image_format": ".nd2",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD703/Enhanced SOX17 Fig 5 raw data/sox2_R6_C4_slow.nd2"
+],
+"total_size_in_bytes": 67928064,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "0088b4b5-5d20-49a9-90c7-1a05706d68ca"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "5dc8f4f7-236b-41a5-9619-41236217c2b1",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': '63ce1f39-5af0-4f3e-ba07-14afeac44e37', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '1', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '1024', '--tile-width', '1024']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD703/0088b4b5-5d20-49a9-90c7-1a05706d68ca/5dc8f4f7-236b-41a5-9619-41236217c2b1.ome.zarr/0"
+],
+"total_size_in_bytes": 53845258,
+"voxel_physical_size_x": 1.2850354090829598e-7,
+"voxel_physical_size_y": 1.2850354090829598e-7,
+"voxel_physical_size_z": 1,
+"size_x": 256,
+"size_y": 256,
+"size_z": 1,
+"size_c": 1,
+"size_t": 500,
+"image_viewer_setting": [],
+"representation_of_uuid": "0088b4b5-5d20-49a9-90c7-1a05706d68ca"
+}
+],
+"total_physical_size_x": 0.00003289690647252377,
+"total_physical_size_y": 0.00003289690647252377,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD703",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2023-05-17",
+"study_title": "An engineered SOX17 induces somatic to neural stem cell fate transition independently from pluripotency reprogramming manuscript.",
+"dataset_title": "SMT expt",
+"total_size_in_bytes": 67928064,
+"file_path": [
+"Enhanced SOX17 Fig 5 raw data/sox2_R6_C4_slow.nd2"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"single molecule tracking",
+"HILO illumination"
+],
+"annotation_type": null
+},
+{
+"uuid": "01504e13-aec4-43a6-962f-8d623df5f455",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "405c1da9-3be6-4b44-b1e4-b1b9c5e54566"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"Type": "Raw data",
+"Target protein mutation": "WT SOX17",
+"Fluorescent ligand": "Halo-JF549",
+"Acqustiion frame rate": "500ms",
+"Cell type": "HeLa"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD703/01504e13-aec4-43a6-962f-8d623df5f455/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "Enhanced SOX17 Fig 5 raw data/sox17_R8_c7_slow.nd2",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "39833f5a-99d9-4f34-ae07-556c9320b714",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "01504e13-aec4-43a6-962f-8d623df5f455"
+}
+}
+],
+"image_format": ".nd2",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD703/Enhanced SOX17 Fig 5 raw data/sox17_R8_c7_slow.nd2"
+],
+"total_size_in_bytes": 67928064,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "01504e13-aec4-43a6-962f-8d623df5f455"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "f3db0abe-85d6-4cc3-ad97-d4f9b95ca8be",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': '39833f5a-99d9-4f34-ae07-556c9320b714', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '1', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '1024', '--tile-width', '1024']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD703/01504e13-aec4-43a6-962f-8d623df5f455/f3db0abe-85d6-4cc3-ad97-d4f9b95ca8be.ome.zarr/0"
+],
+"total_size_in_bytes": 51750174,
+"voxel_physical_size_x": 1.2850354090829598e-7,
+"voxel_physical_size_y": 1.2850354090829598e-7,
+"voxel_physical_size_z": 1,
+"size_x": 256,
+"size_y": 256,
+"size_z": 1,
+"size_c": 1,
+"size_t": 500,
+"image_viewer_setting": [],
+"representation_of_uuid": "01504e13-aec4-43a6-962f-8d623df5f455"
+}
+],
+"total_physical_size_x": 0.00003289690647252377,
+"total_physical_size_y": 0.00003289690647252377,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD703",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2023-05-17",
+"study_title": "An engineered SOX17 induces somatic to neural stem cell fate transition independently from pluripotency reprogramming manuscript.",
+"dataset_title": "SMT expt",
+"total_size_in_bytes": 67928064,
+"file_path": [
+"Enhanced SOX17 Fig 5 raw data/sox17_R8_c7_slow.nd2"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"single molecule tracking",
+"HILO illumination"
+],
+"annotation_type": null
+}
+],
+"matching_images": 163,
+"matching_images_relation": "eq"
+}
+]
+},
+{
+"accession_id": "S-BIAD597",
+"study_title": "Single-particle tracking (SPT) data of HER2 labeled with a non-activating nanobody in HeLa cells activated with the ligands EGF, TGFα, EREG, NRGβ1",
+"matching_images": 2400,
+"matching_images_relation": "eq",
+"datasets": [
+{
+"submission_dataset_uuid": "74131fdb-2ea5-4052-8547-4641dccade0f",
+"dataset_title": "SPT of HER2",
+"images": [
+{
+"uuid": "000f5379-6033-42e5-a00f-b4df9eab726b",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "16ce6f75-9e29-4e22-aff4-07c3c073b3e7"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"Type": "cells",
+"Measurement": "bright light image",
+"Condition": "EGF"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD597/000f5379-6033-42e5-a00f-b4df9eab726b/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "HER2/EGF/Sample_5/cells/220414_CS3_EGF_cell7_DL.tif",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "885b2f93-9518-4620-bd27-06a2e243f026",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "000f5379-6033-42e5-a00f-b4df9eab726b"
+}
+}
+],
+"image_format": ".tif",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD597/HER2/EGF/Sample_5/cells/220414_CS3_EGF_cell7_DL.tif"
+],
+"total_size_in_bytes": 131243,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "000f5379-6033-42e5-a00f-b4df9eab726b"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "5917e580-ca29-4470-a9f6-c1f9be50077c",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': '885b2f93-9518-4620-bd27-06a2e243f026', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '1', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '1024', '--tile-width', '1024']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD597/000f5379-6033-42e5-a00f-b4df9eab726b/5917e580-ca29-4470-a9f6-c1f9be50077c.ome.zarr/0"
+],
+"total_size_in_bytes": 119955,
+"voxel_physical_size_x": 1,
+"voxel_physical_size_y": 1,
+"voxel_physical_size_z": 1,
+"size_x": 256,
+"size_y": 256,
+"size_z": 1,
+"size_c": 1,
+"size_t": 1,
+"image_viewer_setting": [],
+"representation_of_uuid": "000f5379-6033-42e5-a00f-b4df9eab726b"
+}
+],
+"total_physical_size_x": null,
+"total_physical_size_y": null,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD597",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2022-12-08",
+"study_title": "Single-particle tracking (SPT) data of HER2 labeled with a non-activating nanobody in HeLa cells activated with the ligands EGF, TGFα, EREG, NRGβ1",
+"dataset_title": "SPT of HER2",
+"total_size_in_bytes": 131243,
+"file_path": [
+"HER2/EGF/Sample_5/cells/220414_CS3_EGF_cell7_DL.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"TIRF",
+"uPAINT"
+],
+"annotation_type": null
+},
+{
+"uuid": "0012470d-a6a2-4b39-a392-ff5aa825ba3b",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "f9763b66-bcfa-4043-80f5-25ac1247f8e9"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"Type": "background",
+"Measurement": "uPAINT",
+"Condition": "TGFα"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD597/0012470d-a6a2-4b39-a392-ff5aa825ba3b/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "HER2/TGF/Sample_2/background/220407_CS2_TGF_background_10.tif",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "bd2fc540-e8a1-468c-a74c-0bf28c81c453",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "0012470d-a6a2-4b39-a392-ff5aa825ba3b"
+}
+}
+],
+"image_format": ".tif",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD597/HER2/TGF/Sample_2/background/220407_CS2_TGF_background_10.tif"
+],
+"total_size_in_bytes": 136326553,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "0012470d-a6a2-4b39-a392-ff5aa825ba3b"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "35fefc64-da3c-4923-9c13-e423133ad463",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': 'bd2fc540-e8a1-468c-a74c-0bf28c81c453', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '1', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '1024', '--tile-width', '1024']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD597/0012470d-a6a2-4b39-a392-ff5aa825ba3b/35fefc64-da3c-4923-9c13-e423133ad463.ome.zarr/0"
+],
+"total_size_in_bytes": 80795295,
+"voxel_physical_size_x": 1,
+"voxel_physical_size_y": 1,
+"voxel_physical_size_z": 1,
+"size_x": 256,
+"size_y": 256,
+"size_z": 1,
+"size_c": 1,
+"size_t": 1000,
+"image_viewer_setting": [],
+"representation_of_uuid": "0012470d-a6a2-4b39-a392-ff5aa825ba3b"
+}
+],
+"total_physical_size_x": null,
+"total_physical_size_y": null,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD597",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2022-12-08",
+"study_title": "Single-particle tracking (SPT) data of HER2 labeled with a non-activating nanobody in HeLa cells activated with the ligands EGF, TGFα, EREG, NRGβ1",
+"dataset_title": "SPT of HER2",
+"total_size_in_bytes": 136326553,
+"file_path": [
+"HER2/TGF/Sample_2/background/220407_CS2_TGF_background_10.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"TIRF",
+"uPAINT"
+],
+"annotation_type": null
+},
+{
+"uuid": "0027c0b7-a08d-4133-9308-64db3ba49750",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "fbbd5c98-a4e3-4f87-a8a0-5d347a05aadf"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"Type": "cells",
+"Measurement": "bright light image",
+"Condition": "without ligand"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD597/0027c0b7-a08d-4133-9308-64db3ba49750/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "HER2/Resting/Sample_3/cells/220411_CS5_Resting_cell7_DL.tif",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "3d91e0c9-55da-4776-92a1-88977e0c3425",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "0027c0b7-a08d-4133-9308-64db3ba49750"
+}
+}
+],
+"image_format": ".tif",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD597/HER2/Resting/Sample_3/cells/220411_CS5_Resting_cell7_DL.tif"
+],
+"total_size_in_bytes": 131243,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "0027c0b7-a08d-4133-9308-64db3ba49750"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "c275fbfe-3a80-4310-8f72-eb16669180e7",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': '3d91e0c9-55da-4776-92a1-88977e0c3425', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '1', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '1024', '--tile-width', '1024']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD597/0027c0b7-a08d-4133-9308-64db3ba49750/c275fbfe-3a80-4310-8f72-eb16669180e7.ome.zarr/0"
+],
+"total_size_in_bytes": 117062,
+"voxel_physical_size_x": 1,
+"voxel_physical_size_y": 1,
+"voxel_physical_size_z": 1,
+"size_x": 256,
+"size_y": 256,
+"size_z": 1,
+"size_c": 1,
+"size_t": 1,
+"image_viewer_setting": [],
+"representation_of_uuid": "0027c0b7-a08d-4133-9308-64db3ba49750"
+}
+],
+"total_physical_size_x": null,
+"total_physical_size_y": null,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD597",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2022-12-08",
+"study_title": "Single-particle tracking (SPT) data of HER2 labeled with a non-activating nanobody in HeLa cells activated with the ligands EGF, TGFα, EREG, NRGβ1",
+"dataset_title": "SPT of HER2",
+"total_size_in_bytes": 131243,
+"file_path": [
+"HER2/Resting/Sample_3/cells/220411_CS5_Resting_cell7_DL.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"TIRF",
+"uPAINT"
+],
+"annotation_type": null
+}
+],
+"matching_images": 2400,
+"matching_images_relation": "eq"
+}
+]
+},
+{
+"accession_id": "S-BIAD3204",
+"study_title": "Ubiquitination regulates granulostasis and DRiP accumulation in SGs under heat stress via the E3 ligase MKRN2 \n",
+"matching_images": 141,
+"matching_images_relation": "eq",
+"datasets": [
+{
+"submission_dataset_uuid": "7fe98d56-9891-4d43-892d-08ddbaa8db53",
+"dataset_title": "TAK243 DRiPs",
+"images": [
+{
+"uuid": "001641bd-5d57-4151-b39e-dd0a41a70774",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "35611ddf-8eaf-464a-8233-05731cababe4 39ce7fcc-7735-4ac7-998f-6a49b8da9a06 8d25ced4-00e9-4924-bdc8-5fce70d94cd9"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"Type": "Image",
+"Heat stress": "yes",
+"Treatment": "TAK243 (1uM)",
+"Channel ": [
+"DAPI",
+"DRiPs",
+"G3BP1-mCherry"
+],
+"filename_c_index": [
+0,
+1,
+2
+]
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD3204/001641bd-5d57-4151-b39e-dd0a41a70774/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "BioImage study components/TAK243 DRiPs/TAK243/TAK243_Rep1/2-TAK-HS-OP_Az488_mChG3BP1_img5",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "cea5565c-d7c4-4f36-9215-3f95b084e154",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "001641bd-5d57-4151-b39e-dd0a41a70774"
+}
+}
+],
+"image_format": ".tif",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/TAK243 DRiPs/TAK243/TAK243_Rep1/2-TAK-HS-OP_Az488_mChG3BP1_img5-ch00.tif",
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/TAK243 DRiPs/TAK243/TAK243_Rep1/2-TAK-HS-OP_Az488_mChG3BP1_img5-ch01.tif",
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/TAK243 DRiPs/TAK243/TAK243_Rep1/2-TAK-HS-OP_Az488_mChG3BP1_img5-ch02.tif"
+],
+"total_size_in_bytes": 3151392,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "001641bd-5d57-4151-b39e-dd0a41a70774"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "107686b5-1507-4a79-994f-e321112368b8",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': 'cea5565c-d7c4-4f36-9215-3f95b084e154', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '1', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '1024', '--tile-width', '1024'], 'channel_assembly': {'dimensions': {'C': 3, 'T': 1, 'X': 1024, 'Y': 1024, 'Z': 1}, 'dtype': 'uint8', 'members': [{'channel_index': 0, 'file_path': 'BioImage study components/TAK243 DRiPs/TAK243/TAK243_Rep1/2-TAK-HS-OP_Az488_mChG3BP1_img5-ch00.tif', 'size_in_bytes': 1050464, 'uri': 'https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/TAK243 DRiPs/TAK243/TAK243_Rep1/2-TAK-HS-OP_Az488_mChG3BP1_img5-ch00.tif', 'uuid': '39ce7fcc-7735-4ac7-998f-6a49b8da9a06'}, {'channel_index': 1, 'file_path': 'BioImage study components/TAK243 DRiPs/TAK243/TAK243_Rep1/2-TAK-HS-OP_Az488_mChG3BP1_img5-ch01.tif', 'size_in_bytes': 1050464, 'uri': 'https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/TAK243 DRiPs/TAK243/TAK243_Rep1/2-TAK-HS-OP_Az488_mChG3BP1_img5-ch01.tif', 'uuid': '35611ddf-8eaf-464a-8233-05731cababe4'}, {'channel_index': 2, 'file_path': 'BioImage study components/TAK243 DRiPs/TAK243/TAK243_Rep1/2-TAK-HS-OP_Az488_mChG3BP1_img5-ch02.tif', 'size_in_bytes': 1050464, 'uri': 'https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/TAK243 DRiPs/TAK243/TAK243_Rep1/2-TAK-HS-OP_Az488_mChG3BP1_img5-ch02.tif', 'uuid': '8d25ced4-00e9-4924-bdc8-5fce70d94cd9'}], 'policy': 'explicit-tiff-channels-v1'}}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD3204/001641bd-5d57-4151-b39e-dd0a41a70774/107686b5-1507-4a79-994f-e321112368b8.ome.zarr/0"
+],
+"total_size_in_bytes": 1178822,
+"voxel_physical_size_x": 1.8037518037518037e-7,
+"voxel_physical_size_y": 1.8037518037518037e-7,
+"voxel_physical_size_z": 1,
+"size_x": 1024,
+"size_y": 1024,
+"size_z": 1,
+"size_c": 3,
+"size_t": 1,
+"image_viewer_setting": [],
+"representation_of_uuid": "001641bd-5d57-4151-b39e-dd0a41a70774"
+}
+],
+"total_physical_size_x": 0.0001847041847041847,
+"total_physical_size_y": 0.0001847041847041847,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD3204",
+"licence_details": {
+"uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+"label": "CC0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg"
+},
+"study_release_date": "2026-04-12",
+"study_title": "Ubiquitination regulates granulostasis and DRiP accumulation in SGs under heat stress via the E3 ligase MKRN2 \n",
+"dataset_title": "TAK243 DRiPs",
+"total_size_in_bytes": 3151392,
+"file_path": [
+"BioImage study components/TAK243 DRiPs/TAK243/TAK243_Rep1/2-TAK-HS-OP_Az488_mChG3BP1_img5-ch00.tif",
+"BioImage study components/TAK243 DRiPs/TAK243/TAK243_Rep1/2-TAK-HS-OP_Az488_mChG3BP1_img5-ch01.tif",
+"BioImage study components/TAK243 DRiPs/TAK243/TAK243_Rep1/2-TAK-HS-OP_Az488_mChG3BP1_img5-ch02.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"confocal microscopy"
+],
+"annotation_type": null
+},
+{
+"uuid": "06578b9f-1448-4cf1-8a91-4262bccce4b6",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "00660985-be7e-4691-92aa-fee867c75309 c15f2083-5392-4df4-abd6-9d28caa0bf1a d8176f06-3600-41e5-8594-74d454b7f657"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"Type": "Image",
+"Heat stress": "yes",
+"Treatment": "DMSO",
+"Channel ": [
+"DAPI",
+"DRiPs",
+"G3BP1-mCherry"
+],
+"filename_c_index": [
+0,
+1,
+2
+]
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD3204/06578b9f-1448-4cf1-8a91-4262bccce4b6/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "BioImage study components/TAK243 DRiPs/DMSO/DMSO_Rep3/2_HS-OP_Azide-mChG3BP1_img1",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "670d9975-bdac-43f2-9f95-af14706a8afc",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "06578b9f-1448-4cf1-8a91-4262bccce4b6"
+}
+}
+],
+"image_format": ".tif",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/TAK243 DRiPs/DMSO/DMSO_Rep3/2_HS-OP_Azide-mChG3BP1_img1-ch00.tif",
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/TAK243 DRiPs/DMSO/DMSO_Rep3/2_HS-OP_Azide-mChG3BP1_img1-ch01.tif",
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/TAK243 DRiPs/DMSO/DMSO_Rep3/2_HS-OP_Azide-mChG3BP1_img1-ch02.tif"
+],
+"total_size_in_bytes": 3151368,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "06578b9f-1448-4cf1-8a91-4262bccce4b6"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "b3afec2b-bd73-4a80-9772-01cb9272f2d4",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': '670d9975-bdac-43f2-9f95-af14706a8afc', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '1', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '1024', '--tile-width', '1024'], 'channel_assembly': {'dimensions': {'C': 3, 'T': 1, 'X': 1024, 'Y': 1024, 'Z': 1}, 'dtype': 'uint8', 'members': [{'channel_index': 0, 'file_path': 'BioImage study components/TAK243 DRiPs/DMSO/DMSO_Rep3/2_HS-OP_Azide-mChG3BP1_img1-ch00.tif', 'size_in_bytes': 1050456, 'uri': 'https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/TAK243 DRiPs/DMSO/DMSO_Rep3/2_HS-OP_Azide-mChG3BP1_img1-ch00.tif', 'uuid': 'd8176f06-3600-41e5-8594-74d454b7f657'}, {'channel_index': 1, 'file_path': 'BioImage study components/TAK243 DRiPs/DMSO/DMSO_Rep3/2_HS-OP_Azide-mChG3BP1_img1-ch01.tif', 'size_in_bytes': 1050456, 'uri': 'https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/TAK243 DRiPs/DMSO/DMSO_Rep3/2_HS-OP_Azide-mChG3BP1_img1-ch01.tif', 'uuid': '00660985-be7e-4691-92aa-fee867c75309'}, {'channel_index': 2, 'file_path': 'BioImage study components/TAK243 DRiPs/DMSO/DMSO_Rep3/2_HS-OP_Azide-mChG3BP1_img1-ch02.tif', 'size_in_bytes': 1050456, 'uri': 'https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/TAK243 DRiPs/DMSO/DMSO_Rep3/2_HS-OP_Azide-mChG3BP1_img1-ch02.tif', 'uuid': 'c15f2083-5392-4df4-abd6-9d28caa0bf1a'}], 'policy': 'explicit-tiff-channels-v1'}}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD3204/06578b9f-1448-4cf1-8a91-4262bccce4b6/b3afec2b-bd73-4a80-9772-01cb9272f2d4.ome.zarr/0"
+],
+"total_size_in_bytes": 1086519,
+"voxel_physical_size_x": 1.8037518037518037e-7,
+"voxel_physical_size_y": 1.8037518037518037e-7,
+"voxel_physical_size_z": 1,
+"size_x": 1024,
+"size_y": 1024,
+"size_z": 1,
+"size_c": 3,
+"size_t": 1,
+"image_viewer_setting": [],
+"representation_of_uuid": "06578b9f-1448-4cf1-8a91-4262bccce4b6"
+}
+],
+"total_physical_size_x": 0.0001847041847041847,
+"total_physical_size_y": 0.0001847041847041847,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD3204",
+"licence_details": {
+"uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+"label": "CC0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg"
+},
+"study_release_date": "2026-04-12",
+"study_title": "Ubiquitination regulates granulostasis and DRiP accumulation in SGs under heat stress via the E3 ligase MKRN2 \n",
+"dataset_title": "TAK243 DRiPs",
+"total_size_in_bytes": 3151368,
+"file_path": [
+"BioImage study components/TAK243 DRiPs/DMSO/DMSO_Rep3/2_HS-OP_Azide-mChG3BP1_img1-ch00.tif",
+"BioImage study components/TAK243 DRiPs/DMSO/DMSO_Rep3/2_HS-OP_Azide-mChG3BP1_img1-ch01.tif",
+"BioImage study components/TAK243 DRiPs/DMSO/DMSO_Rep3/2_HS-OP_Azide-mChG3BP1_img1-ch02.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"confocal microscopy"
+],
+"annotation_type": null
+},
+{
+"uuid": "0dc9aa25-edf3-4830-b30b-191ad2759186",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "58957d10-99bc-4df1-99b5-9d803153ec85 6c770857-9268-4033-8d4b-4b006f4f9aca f7c15c12-6090-48fb-95df-b895b5810079"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"Type": "Image",
+"Heat stress": "yes",
+"Treatment": "TAK243 (1uM)",
+"Channel ": [
+"DAPI",
+"DRiPs",
+"G3BP1-mCherry"
+],
+"filename_c_index": [
+0,
+1,
+2
+]
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD3204/0dc9aa25-edf3-4830-b30b-191ad2759186/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "BioImage study components/TAK243 DRiPs/TAK243/TAK243_Rep3/2_HS-OP-TAK243_Azide-mChG3BP1_img10",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "174f2538-e044-445d-8b3a-90d25c8df337",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "0dc9aa25-edf3-4830-b30b-191ad2759186"
+}
+}
+],
+"image_format": ".tif",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/TAK243 DRiPs/TAK243/TAK243_Rep3/2_HS-OP-TAK243_Azide-mChG3BP1_img10-ch00.tif",
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/TAK243 DRiPs/TAK243/TAK243_Rep3/2_HS-OP-TAK243_Azide-mChG3BP1_img10-ch01.tif",
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/TAK243 DRiPs/TAK243/TAK243_Rep3/2_HS-OP-TAK243_Azide-mChG3BP1_img10-ch02.tif"
+],
+"total_size_in_bytes": 3151416,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "0dc9aa25-edf3-4830-b30b-191ad2759186"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "f6744dd1-1af5-4cde-a31e-2d1c7371d7fa",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': '174f2538-e044-445d-8b3a-90d25c8df337', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '1', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '1024', '--tile-width', '1024'], 'channel_assembly': {'dimensions': {'C': 3, 'T': 1, 'X': 1024, 'Y': 1024, 'Z': 1}, 'dtype': 'uint8', 'members': [{'channel_index': 0, 'file_path': 'BioImage study components/TAK243 DRiPs/TAK243/TAK243_Rep3/2_HS-OP-TAK243_Azide-mChG3BP1_img10-ch00.tif', 'size_in_bytes': 1050472, 'uri': 'https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/TAK243 DRiPs/TAK243/TAK243_Rep3/2_HS-OP-TAK243_Azide-mChG3BP1_img10-ch00.tif', 'uuid': '6c770857-9268-4033-8d4b-4b006f4f9aca'}, {'channel_index': 1, 'file_path': 'BioImage study components/TAK243 DRiPs/TAK243/TAK243_Rep3/2_HS-OP-TAK243_Azide-mChG3BP1_img10-ch01.tif', 'size_in_bytes': 1050472, 'uri': 'https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/TAK243 DRiPs/TAK243/TAK243_Rep3/2_HS-OP-TAK243_Azide-mChG3BP1_img10-ch01.tif', 'uuid': 'f7c15c12-6090-48fb-95df-b895b5810079'}, {'channel_index': 2, 'file_path': 'BioImage study components/TAK243 DRiPs/TAK243/TAK243_Rep3/2_HS-OP-TAK243_Azide-mChG3BP1_img10-ch02.tif', 'size_in_bytes': 1050472, 'uri': 'https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/TAK243 DRiPs/TAK243/TAK243_Rep3/2_HS-OP-TAK243_Azide-mChG3BP1_img10-ch02.tif', 'uuid': '58957d10-99bc-4df1-99b5-9d803153ec85'}], 'policy': 'explicit-tiff-channels-v1'}}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD3204/0dc9aa25-edf3-4830-b30b-191ad2759186/f6744dd1-1af5-4cde-a31e-2d1c7371d7fa.ome.zarr/0"
+],
+"total_size_in_bytes": 1086701,
+"voxel_physical_size_x": 1.8037518037518037e-7,
+"voxel_physical_size_y": 1.8037518037518037e-7,
+"voxel_physical_size_z": 1,
+"size_x": 1024,
+"size_y": 1024,
+"size_z": 1,
+"size_c": 3,
+"size_t": 1,
+"image_viewer_setting": [],
+"representation_of_uuid": "0dc9aa25-edf3-4830-b30b-191ad2759186"
+}
+],
+"total_physical_size_x": 0.0001847041847041847,
+"total_physical_size_y": 0.0001847041847041847,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD3204",
+"licence_details": {
+"uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+"label": "CC0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg"
+},
+"study_release_date": "2026-04-12",
+"study_title": "Ubiquitination regulates granulostasis and DRiP accumulation in SGs under heat stress via the E3 ligase MKRN2 \n",
+"dataset_title": "TAK243 DRiPs",
+"total_size_in_bytes": 3151416,
+"file_path": [
+"BioImage study components/TAK243 DRiPs/TAK243/TAK243_Rep3/2_HS-OP-TAK243_Azide-mChG3BP1_img10-ch00.tif",
+"BioImage study components/TAK243 DRiPs/TAK243/TAK243_Rep3/2_HS-OP-TAK243_Azide-mChG3BP1_img10-ch01.tif",
+"BioImage study components/TAK243 DRiPs/TAK243/TAK243_Rep3/2_HS-OP-TAK243_Azide-mChG3BP1_img10-ch02.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"confocal microscopy"
+],
+"annotation_type": null
+}
+],
+"matching_images": 64,
+"matching_images_relation": "eq"
+},
+{
+"submission_dataset_uuid": "b907e593-2a01-4af0-bcf2-984de554060a",
+"dataset_title": "siMKRN2 DRiPs",
+"images": [
+{
+"uuid": "029bfd36-5dd4-4d0c-b373-4b77cb3ec70a",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "601fac09-c3a8-4477-b828-3f689fcfa3ec f60bead1-00a0-43a2-bbd8-c60adad0aa04 fbd3f7eb-019c-4998-9cc2-d1ef42cbeff3"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"Type": "Image",
+"Heat stress": "yes",
+"Treatment ": "siMKRN2",
+"Channel": [
+"DAPI",
+"DRiPs",
+"G3BP1-mCherry"
+],
+"filename_c_index": [
+0,
+1,
+2
+]
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD3204/029bfd36-5dd4-4d0c-b373-4b77cb3ec70a/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep1/1_siMKRN2_HS-OP_azide-G3BP1_img5",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "3422a91c-4e42-4550-8a28-fbb55205314b",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "029bfd36-5dd4-4d0c-b373-4b77cb3ec70a"
+}
+}
+],
+"image_format": ".tif",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep1/1_siMKRN2_HS-OP_azide-G3BP1_img5-ch00.tif",
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep1/1_siMKRN2_HS-OP_azide-G3BP1_img5-ch01.tif",
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep1/1_siMKRN2_HS-OP_azide-G3BP1_img5-ch02.tif"
+],
+"total_size_in_bytes": 3151398,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "029bfd36-5dd4-4d0c-b373-4b77cb3ec70a"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "ad09c4a4-de7c-49b0-8bf9-0768886f33dc",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': '3422a91c-4e42-4550-8a28-fbb55205314b', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '1', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '1024', '--tile-width', '1024'], 'channel_assembly': {'dimensions': {'C': 3, 'T': 1, 'X': 1024, 'Y': 1024, 'Z': 1}, 'dtype': 'uint8', 'members': [{'channel_index': 0, 'file_path': 'BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep1/1_siMKRN2_HS-OP_azide-G3BP1_img5-ch00.tif', 'size_in_bytes': 1050466, 'uri': 'https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep1/1_siMKRN2_HS-OP_azide-G3BP1_img5-ch00.tif', 'uuid': '601fac09-c3a8-4477-b828-3f689fcfa3ec'}, {'channel_index': 1, 'file_path': 'BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep1/1_siMKRN2_HS-OP_azide-G3BP1_img5-ch01.tif', 'size_in_bytes': 1050466, 'uri': 'https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep1/1_siMKRN2_HS-OP_azide-G3BP1_img5-ch01.tif', 'uuid': 'f60bead1-00a0-43a2-bbd8-c60adad0aa04'}, {'channel_index': 2, 'file_path': 'BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep1/1_siMKRN2_HS-OP_azide-G3BP1_img5-ch02.tif', 'size_in_bytes': 1050466, 'uri': 'https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep1/1_siMKRN2_HS-OP_azide-G3BP1_img5-ch02.tif', 'uuid': 'fbd3f7eb-019c-4998-9cc2-d1ef42cbeff3'}], 'policy': 'explicit-tiff-channels-v1'}}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD3204/029bfd36-5dd4-4d0c-b373-4b77cb3ec70a/ad09c4a4-de7c-49b0-8bf9-0768886f33dc.ome.zarr/0"
+],
+"total_size_in_bytes": 977673,
+"voxel_physical_size_x": 1.2699327049960296e-7,
+"voxel_physical_size_y": 1.2699327049960296e-7,
+"voxel_physical_size_z": 1,
+"size_x": 1024,
+"size_y": 1024,
+"size_z": 1,
+"size_c": 3,
+"size_t": 1,
+"image_viewer_setting": [],
+"representation_of_uuid": "029bfd36-5dd4-4d0c-b373-4b77cb3ec70a"
+}
+],
+"total_physical_size_x": 0.00013004110899159343,
+"total_physical_size_y": 0.00013004110899159343,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD3204",
+"licence_details": {
+"uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+"label": "CC0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg"
+},
+"study_release_date": "2026-04-12",
+"study_title": "Ubiquitination regulates granulostasis and DRiP accumulation in SGs under heat stress via the E3 ligase MKRN2 \n",
+"dataset_title": "siMKRN2 DRiPs",
+"total_size_in_bytes": 3151398,
+"file_path": [
+"BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep1/1_siMKRN2_HS-OP_azide-G3BP1_img5-ch00.tif",
+"BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep1/1_siMKRN2_HS-OP_azide-G3BP1_img5-ch01.tif",
+"BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep1/1_siMKRN2_HS-OP_azide-G3BP1_img5-ch02.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"confocal microscopy"
+],
+"annotation_type": null
+},
+{
+"uuid": "030dd017-2bf9-41af-8f20-a4b79268acc2",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "75bd8c0f-fbe8-4642-9e37-ff69231c3f02 a244e145-105f-4a97-b9d3-fd1390bca76e a59df325-1427-4890-bfaf-c2eb6b1a2b84"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"Type": "Image",
+"Heat stress": "yes",
+"Treatment ": "siMKRN2",
+"Channel": [
+"DAPI",
+"DRiPs",
+"G3BP1-mCherry"
+],
+"filename_c_index": [
+0,
+1,
+2
+]
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD3204/030dd017-2bf9-41af-8f20-a4b79268acc2/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep1/1_siMKRN2_HS-OP_azide-G3BP1_img10",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "52170375-dc03-4793-b33b-d42ac3761a09",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "030dd017-2bf9-41af-8f20-a4b79268acc2"
+}
+}
+],
+"image_format": ".tif",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep1/1_siMKRN2_HS-OP_azide-G3BP1_img10-ch00.tif",
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep1/1_siMKRN2_HS-OP_azide-G3BP1_img10-ch01.tif",
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep1/1_siMKRN2_HS-OP_azide-G3BP1_img10-ch02.tif"
+],
+"total_size_in_bytes": 3151404,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "030dd017-2bf9-41af-8f20-a4b79268acc2"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "3c98ec73-ef96-4774-81b0-c44998d08ac2",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': '52170375-dc03-4793-b33b-d42ac3761a09', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '1', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '1024', '--tile-width', '1024'], 'channel_assembly': {'dimensions': {'C': 3, 'T': 1, 'X': 1024, 'Y': 1024, 'Z': 1}, 'dtype': 'uint8', 'members': [{'channel_index': 0, 'file_path': 'BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep1/1_siMKRN2_HS-OP_azide-G3BP1_img10-ch00.tif', 'size_in_bytes': 1050468, 'uri': 'https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep1/1_siMKRN2_HS-OP_azide-G3BP1_img10-ch00.tif', 'uuid': 'a59df325-1427-4890-bfaf-c2eb6b1a2b84'}, {'channel_index': 1, 'file_path': 'BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep1/1_siMKRN2_HS-OP_azide-G3BP1_img10-ch01.tif', 'size_in_bytes': 1050468, 'uri': 'https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep1/1_siMKRN2_HS-OP_azide-G3BP1_img10-ch01.tif', 'uuid': 'a244e145-105f-4a97-b9d3-fd1390bca76e'}, {'channel_index': 2, 'file_path': 'BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep1/1_siMKRN2_HS-OP_azide-G3BP1_img10-ch02.tif', 'size_in_bytes': 1050468, 'uri': 'https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep1/1_siMKRN2_HS-OP_azide-G3BP1_img10-ch02.tif', 'uuid': '75bd8c0f-fbe8-4642-9e37-ff69231c3f02'}], 'policy': 'explicit-tiff-channels-v1'}}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD3204/030dd017-2bf9-41af-8f20-a4b79268acc2/3c98ec73-ef96-4774-81b0-c44998d08ac2.ome.zarr/0"
+],
+"total_size_in_bytes": 1214851,
+"voxel_physical_size_x": 1.3228984864586125e-7,
+"voxel_physical_size_y": 1.3228984864586125e-7,
+"voxel_physical_size_z": 1,
+"size_x": 1024,
+"size_y": 1024,
+"size_z": 1,
+"size_c": 3,
+"size_t": 1,
+"image_viewer_setting": [],
+"representation_of_uuid": "030dd017-2bf9-41af-8f20-a4b79268acc2"
+}
+],
+"total_physical_size_x": 0.00013546480501336192,
+"total_physical_size_y": 0.00013546480501336192,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD3204",
+"licence_details": {
+"uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+"label": "CC0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg"
+},
+"study_release_date": "2026-04-12",
+"study_title": "Ubiquitination regulates granulostasis and DRiP accumulation in SGs under heat stress via the E3 ligase MKRN2 \n",
+"dataset_title": "siMKRN2 DRiPs",
+"total_size_in_bytes": 3151404,
+"file_path": [
+"BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep1/1_siMKRN2_HS-OP_azide-G3BP1_img10-ch00.tif",
+"BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep1/1_siMKRN2_HS-OP_azide-G3BP1_img10-ch01.tif",
+"BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep1/1_siMKRN2_HS-OP_azide-G3BP1_img10-ch02.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"confocal microscopy"
+],
+"annotation_type": null
+},
+{
+"uuid": "035c0f0d-623e-4003-b38d-4cb0db843620",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "357ea626-410f-4f64-a121-8fa3b13e0a24 641d572e-421c-409e-8ef6-b6cd948db017 c4c62d7e-6553-4ab6-b4ec-35864eea4f60"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"Type": "Image",
+"Heat stress": "yes",
+"Treatment ": "siMKRN2",
+"Channel": [
+"DAPI",
+"DRiPs",
+"G3BP1-mCherry"
+],
+"filename_c_index": [
+0,
+1,
+2
+]
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD3204/035c0f0d-623e-4003-b38d-4cb0db843620/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep3/3_siMKRN2_HS-OP_azide-G3BP1_img11",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "b65feb5f-6130-45c0-8fa8-edc3a3ffc4c0",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "035c0f0d-623e-4003-b38d-4cb0db843620"
+}
+}
+],
+"image_format": ".tif",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep3/3_siMKRN2_HS-OP_azide-G3BP1_img11-ch00.tif",
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep3/3_siMKRN2_HS-OP_azide-G3BP1_img11-ch01.tif",
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep3/3_siMKRN2_HS-OP_azide-G3BP1_img11-ch02.tif"
+],
+"total_size_in_bytes": 3151404,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "035c0f0d-623e-4003-b38d-4cb0db843620"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "8fd7f577-3bb4-425e-a786-3aad434a2520",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': 'b65feb5f-6130-45c0-8fa8-edc3a3ffc4c0', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '1', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '1024', '--tile-width', '1024'], 'channel_assembly': {'dimensions': {'C': 3, 'T': 1, 'X': 1024, 'Y': 1024, 'Z': 1}, 'dtype': 'uint8', 'members': [{'channel_index': 0, 'file_path': 'BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep3/3_siMKRN2_HS-OP_azide-G3BP1_img11-ch00.tif', 'size_in_bytes': 1050468, 'uri': 'https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep3/3_siMKRN2_HS-OP_azide-G3BP1_img11-ch00.tif', 'uuid': '641d572e-421c-409e-8ef6-b6cd948db017'}, {'channel_index': 1, 'file_path': 'BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep3/3_siMKRN2_HS-OP_azide-G3BP1_img11-ch01.tif', 'size_in_bytes': 1050468, 'uri': 'https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep3/3_siMKRN2_HS-OP_azide-G3BP1_img11-ch01.tif', 'uuid': '357ea626-410f-4f64-a121-8fa3b13e0a24'}, {'channel_index': 2, 'file_path': 'BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep3/3_siMKRN2_HS-OP_azide-G3BP1_img11-ch02.tif', 'size_in_bytes': 1050468, 'uri': 'https://www.ebi.ac.uk/biostudies/files/S-BIAD3204/BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep3/3_siMKRN2_HS-OP_azide-G3BP1_img11-ch02.tif', 'uuid': 'c4c62d7e-6553-4ab6-b4ec-35864eea4f60'}], 'policy': 'explicit-tiff-channels-v1'}}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD3204/035c0f0d-623e-4003-b38d-4cb0db843620/8fd7f577-3bb4-425e-a786-3aad434a2520.ome.zarr/0"
+],
+"total_size_in_bytes": 1282034,
+"voxel_physical_size_x": 1.8037518037518037e-7,
+"voxel_physical_size_y": 1.8037518037518037e-7,
+"voxel_physical_size_z": 1,
+"size_x": 1024,
+"size_y": 1024,
+"size_z": 1,
+"size_c": 3,
+"size_t": 1,
+"image_viewer_setting": [],
+"representation_of_uuid": "035c0f0d-623e-4003-b38d-4cb0db843620"
+}
+],
+"total_physical_size_x": 0.0001847041847041847,
+"total_physical_size_y": 0.0001847041847041847,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD3204",
+"licence_details": {
+"uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+"label": "CC0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg"
+},
+"study_release_date": "2026-04-12",
+"study_title": "Ubiquitination regulates granulostasis and DRiP accumulation in SGs under heat stress via the E3 ligase MKRN2 \n",
+"dataset_title": "siMKRN2 DRiPs",
+"total_size_in_bytes": 3151404,
+"file_path": [
+"BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep3/3_siMKRN2_HS-OP_azide-G3BP1_img11-ch00.tif",
+"BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep3/3_siMKRN2_HS-OP_azide-G3BP1_img11-ch01.tif",
+"BioImage study components/siMKRN2 DRiPs/siMKRN2/siMKRN2_Rep3/3_siMKRN2_HS-OP_azide-G3BP1_img11-ch02.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"confocal microscopy"
+],
+"annotation_type": null
+}
+],
+"matching_images": 60,
+"matching_images_relation": "eq"
+}
+]
+},
+{
+"accession_id": "S-BIAD712",
+"study_title": "Multispectral imaging of 7 organelles in live undifferentiated human induced pluripotent stem cells (hiPSCs).",
+"matching_images": 67,
+"matching_images_relation": "eq",
+"datasets": [
+{
+"submission_dataset_uuid": "02febbb2-9f3e-406c-ae7f-4e4c68bda1e4",
+"dataset_title": "SubmissionBIA_04072023_MSi07L_iPSCshNGN2_MCZ",
+"images": [
+{
+"uuid": "001e0a09-280a-4df4-ba35-61a3a49a9c21",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "b0c992b5-1f06-4bb2-ab6a-7fb520e47989"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"File Name": "TS_PBTOhNGN2hiPSCs_BR1_N11_Unmixed",
+"Model Organism": "human iPSCs undifferentiated",
+"strain": "KOLF2.1J wild-type/ pbTOhNGN2",
+"Microscopy": "Lambda scan - Unmixed",
+"Image Type": "Time serie",
+"Zstack slices/cycles Number": 100,
+"Biological replicate Number": 1,
+"Image Number": 11,
+"Channel 1 Tag": "mBFP2",
+"Channel 1 Organelle": "Nuclei",
+"Channel 2 Tag": "mTurquoise2",
+"Channel 2 Organelle": "Lysosomes",
+"Channel 3 Tag": "eGFP",
+"Channel 3 Organelle": "Mitochondria",
+"Channel 4 Tag": "oxVenus",
+"Channel 4 Organelle": "Golgi",
+"Channel 5 Tag": "mOrange2",
+"Channel 5 Organelle": "Peroxisomes",
+"Channel 6 Tag": "mApple",
+"Channel 6 Organelle": "Endoplasmic Reticulum",
+"Channel 7 Tag": "Dye Bodipy665",
+"Channel 7 Organelle": "Lipid Droplets",
+"Channel 8": "Residual channel generated post-Unmixing"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD712/001e0a09-280a-4df4-ba35-61a3a49a9c21/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "TS_PBTOhNGN2hiPSCs_BR1_N11_Unmixed.czi",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "8c4aa016-000a-4334-8b13-0a7c9dce9af9",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "001e0a09-280a-4df4-ba35-61a3a49a9c21"
+}
+}
+],
+"image_format": ".czi",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD712/TS_PBTOhNGN2hiPSCs_BR1_N11_Unmixed.czi"
+],
+"total_size_in_bytes": 944197408,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "001e0a09-280a-4df4-ba35-61a3a49a9c21"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "e46fd984-5bde-4f99-99c1-fba6ae95181d",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': '8c4aa016-000a-4334-8b13-0a7c9dce9af9', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '1', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '1024', '--tile-width', '1024']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD712/001e0a09-280a-4df4-ba35-61a3a49a9c21/e46fd984-5bde-4f99-99c1-fba6ae95181d.ome.zarr/0"
+],
+"total_size_in_bytes": 841117192,
+"voxel_physical_size_x": 7.987165184837316e-8,
+"voxel_physical_size_y": 7.987165184837316e-8,
+"voxel_physical_size_z": 1,
+"size_x": 768,
+"size_y": 768,
+"size_z": 1,
+"size_c": 8,
+"size_t": 100,
+"image_viewer_setting": [],
+"representation_of_uuid": "001e0a09-280a-4df4-ba35-61a3a49a9c21"
+}
+],
+"total_physical_size_x": 0.00006134142861955059,
+"total_physical_size_y": 0.00006134142861955059,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD712",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2023-05-26",
+"study_title": "Multispectral imaging of 7 organelles in live undifferentiated human induced pluripotent stem cells (hiPSCs).",
+"dataset_title": "SubmissionBIA_04072023_MSi07L_iPSCshNGN2_MCZ",
+"total_size_in_bytes": 944197408,
+"file_path": [
+"TS_PBTOhNGN2hiPSCs_BR1_N11_Unmixed.czi"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"confocal microscopy"
+],
+"annotation_type": null
+},
+{
+"uuid": "0612f0e0-9f10-480f-b34f-5a6a029216a7",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "96f90012-9e82-450e-92cb-4d58f311daf0"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"File Name": "TS_PBTOhNGN2hiPSCs_BR3_N14_Unmixed",
+"Model Organism": "human iPSCs undifferentiated",
+"strain": "KOLF2.1J wild-type/ pbTOhNGN2",
+"Microscopy": "Lambda scan - Unmixed",
+"Image Type": "Time serie",
+"Zstack slices/cycles Number": 100,
+"Biological replicate Number": 3,
+"Image Number": 14,
+"Channel 1 Tag": "mBFP2",
+"Channel 1 Organelle": "Nuclei",
+"Channel 2 Tag": "mTurquoise2",
+"Channel 2 Organelle": "Lysosomes",
+"Channel 3 Tag": "eGFP",
+"Channel 3 Organelle": "Mitochondria",
+"Channel 4 Tag": "oxVenus",
+"Channel 4 Organelle": "Golgi",
+"Channel 5 Tag": "mOrange2",
+"Channel 5 Organelle": "Peroxisomes",
+"Channel 6 Tag": "mApple",
+"Channel 6 Organelle": "Endoplasmic Reticulum",
+"Channel 7 Tag": "Dye Bodipy665",
+"Channel 7 Organelle": "Lipid Droplets",
+"Channel 8": "Residual channel generated post-Unmixing"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD712/0612f0e0-9f10-480f-b34f-5a6a029216a7/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "TS_PBTOhNGN2hiPSCs_BR3_N14_Unmixed.czi",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "4afdd72f-e448-4dbb-a580-65a3473a642c",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "0612f0e0-9f10-480f-b34f-5a6a029216a7"
+}
+}
+],
+"image_format": ".czi",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD712/TS_PBTOhNGN2hiPSCs_BR3_N14_Unmixed.czi"
+],
+"total_size_in_bytes": 944196448,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "0612f0e0-9f10-480f-b34f-5a6a029216a7"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "fbce53eb-0698-4df4-8677-bf46e38542fd",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': '4afdd72f-e448-4dbb-a580-65a3473a642c', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '1', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '1024', '--tile-width', '1024']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD712/0612f0e0-9f10-480f-b34f-5a6a029216a7/fbce53eb-0698-4df4-8677-bf46e38542fd.ome.zarr/0"
+],
+"total_size_in_bytes": 801593389,
+"voxel_physical_size_x": 7.987165184837316e-8,
+"voxel_physical_size_y": 7.987165184837316e-8,
+"voxel_physical_size_z": 1,
+"size_x": 768,
+"size_y": 768,
+"size_z": 1,
+"size_c": 8,
+"size_t": 100,
+"image_viewer_setting": [],
+"representation_of_uuid": "0612f0e0-9f10-480f-b34f-5a6a029216a7"
+}
+],
+"total_physical_size_x": 0.00006134142861955059,
+"total_physical_size_y": 0.00006134142861955059,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD712",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2023-05-26",
+"study_title": "Multispectral imaging of 7 organelles in live undifferentiated human induced pluripotent stem cells (hiPSCs).",
+"dataset_title": "SubmissionBIA_04072023_MSi07L_iPSCshNGN2_MCZ",
+"total_size_in_bytes": 944196448,
+"file_path": [
+"TS_PBTOhNGN2hiPSCs_BR3_N14_Unmixed.czi"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"confocal microscopy"
+],
+"annotation_type": null
+},
+{
+"uuid": "0a1e94bc-c3c3-4bab-a115-b6d833fb581c",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "1242f168-dc3a-41f1-97c1-a4480d4a4497"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"File Name": "ZSTACK_PBTOhNGN2hiPSCs_BR1_N23_Unmixed",
+"Model Organism": "human iPSCs undifferentiated",
+"strain": "KOLF2.1J wild-type/ pbTOhNGN2",
+"Microscopy": "Lambda scan - Unmixed",
+"Image Type": "Zstack",
+"Zstack slices/cycles Number": 14,
+"Biological replicate Number": 1,
+"Image Number": 23,
+"Channel 1 Tag": "mBFP2",
+"Channel 1 Organelle": "Nuclei",
+"Channel 2 Tag": "mTurquoise2",
+"Channel 2 Organelle": "Lysosomes",
+"Channel 3 Tag": "eGFP",
+"Channel 3 Organelle": "Mitochondria",
+"Channel 4 Tag": "oxVenus",
+"Channel 4 Organelle": "Golgi",
+"Channel 5 Tag": "mOrange2",
+"Channel 5 Organelle": "Peroxisomes",
+"Channel 6 Tag": "mApple",
+"Channel 6 Organelle": "Endoplasmic Reticulum",
+"Channel 7 Tag": "Dye Bodipy665",
+"Channel 7 Organelle": "Lipid Droplets",
+"Channel 8": "Residual channel generated post-Unmixing"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD712/0a1e94bc-c3c3-4bab-a115-b6d833fb581c/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "ZSTACK_PBTOhNGN2hiPSCs_BR1_N23_Unmixed.czi",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "db380d77-ddae-4f17-b296-2f5f766c805d",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "0a1e94bc-c3c3-4bab-a115-b6d833fb581c"
+}
+}
+],
+"image_format": ".czi",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD712/ZSTACK_PBTOhNGN2hiPSCs_BR1_N23_Unmixed.czi"
+],
+"total_size_in_bytes": 132261984,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "0a1e94bc-c3c3-4bab-a115-b6d833fb581c"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "022b6244-2027-40dd-96af-e740c12f1c9c",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': 'db380d77-ddae-4f17-b296-2f5f766c805d', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '16', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '256', '--tile-width', '256']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD712/0a1e94bc-c3c3-4bab-a115-b6d833fb581c/022b6244-2027-40dd-96af-e740c12f1c9c.ome.zarr/0"
+],
+"total_size_in_bytes": 113082530,
+"voxel_physical_size_x": 7.987165184837316e-8,
+"voxel_physical_size_y": 7.987165184837316e-8,
+"voxel_physical_size_z": 5.804527163320905e-7,
+"size_x": 768,
+"size_y": 768,
+"size_z": 14,
+"size_c": 8,
+"size_t": 1,
+"image_viewer_setting": [],
+"representation_of_uuid": "0a1e94bc-c3c3-4bab-a115-b6d833fb581c"
+}
+],
+"total_physical_size_x": 0.00006134142861955059,
+"total_physical_size_y": 0.00006134142861955059,
+"total_physical_size_z": 0.000008126338028649268,
+"accession_id": "S-BIAD712",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2023-05-26",
+"study_title": "Multispectral imaging of 7 organelles in live undifferentiated human induced pluripotent stem cells (hiPSCs).",
+"dataset_title": "SubmissionBIA_04072023_MSi07L_iPSCshNGN2_MCZ",
+"total_size_in_bytes": 132261984,
+"file_path": [
+"ZSTACK_PBTOhNGN2hiPSCs_BR1_N23_Unmixed.czi"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"confocal microscopy"
+],
+"annotation_type": null
+}
+],
+"matching_images": 67,
+"matching_images_relation": "eq"
+}
+]
+},
+{
+"accession_id": "S-BIAD1285",
+"study_title": "SurGen: 1020 H&E-stained Whole Slide Images With Survival and Genetic Markers",
+"matching_images": 2040,
+"matching_images_relation": "eq",
+"datasets": [
+{
+"submission_dataset_uuid": "2ead6c5a-b133-45ed-bf07-1f317d317579",
+"dataset_title": "H&E whole slide images (OME-Zarr)",
+"images": [
+{
+"uuid": "0029299a-5a40-4e37-a8a4-bb06be730817",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "147b92b1-4d0d-4105-96e0-d9f18fe9fd09"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"case_id": 179,
+"SR386_died_within_5_years": 1,
+"SR386_days_till_death": "1298",
+"SR386_crc_primary_cause_of_death": 1,
+"SR386_age_at_diagnosis": 60,
+"SR386_sex": "F",
+"SR386_site_of_tumour": "transverse colon",
+"SR386_site_of_tumour_grouping": "transverse colon",
+"SR386_kras_ex_2": "WT",
+"SR386_kras_ex_3": "WT",
+"SR386_kras_codon_117": "WT",
+"SR386_nras_ex_2": "WT",
+"SR386_nras_ex_3": "WT",
+"SR386_braf_mutant_status": "M (V600E)",
+"SR386_mmr_ihc": "NO LOSS",
+"SR386_mmr_loss_binary": 0,
+"SR386_primary_metastatic": "P",
+"SR386_stage": "4",
+"SR386_stage_subgroup": "4",
+"SR386_pT": "pT4b",
+"SR386_pN": "N2",
+"SR386_pM": "M1",
+"SR386_tumour_type": "A/C",
+"SR386_differentiation": "Mod",
+"SR386_peri_surface_involved": "Y",
+"SR386_distance_to_peritoneum_macroscopic_measurement": "0mm",
+"SR386_em_lvi": "Y",
+"SR386_em_lvi_notes": "Lymphatic",
+"SR386_pre-op_radio": "-",
+"SR386_pre-op_chemo": "-",
+"source_image": "SR386_WSIs/SR386_40X_HE_T179_01.czi",
+"Description": "OME-NGFF v0.5 sharded-Zarr-v3 conversion of SR386_40X_HE_T179_01.czi"
+}
+}
+}
+],
+"label": "SR386_40X_HE_T179_01 (OME-Zarr)",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "c98dcaaa-424b-4a2f-8c66-66441c416958",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "0029299a-5a40-4e37-a8a4-bb06be730817"
+}
+}
+],
+"image_format": ".ome.zarr.zip",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD1285/ome-zarr/SR386_40X_HE_T179_01.ome.zarr.zip"
+],
+"total_size_in_bytes": 59873515108,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "0029299a-5a40-4e37-a8a4-bb06be730817"
+}
+],
+"total_physical_size_x": null,
+"total_physical_size_y": null,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD1285",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2024-07-24",
+"study_title": "SurGen: 1020 H&E-stained Whole Slide Images With Survival and Genetic Markers",
+"dataset_title": "H&E whole slide images (OME-Zarr)",
+"total_size_in_bytes": 59873515108,
+"file_path": [
+"ome-zarr/SR386_40X_HE_T179_01.ome.zarr.zip"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"bright-field microscopy"
+],
+"annotation_type": null
+},
+{
+"uuid": "005fdfeb-46fc-4a2d-89be-dba0707b7557",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "9625de2b-e861-4541-b5d9-a98a4d96252a"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"case_id": 554,
+"SR386_died_within_5_years": 0,
+"SR386_days_till_death": "Alive",
+"SR386_age_at_diagnosis": 70,
+"SR386_sex": "M",
+"SR386_site_of_tumour": "rectum",
+"SR386_site_of_tumour_grouping": "rectum",
+"SR386_kras_ex_2": "WT",
+"SR386_kras_ex_3": "WT",
+"SR386_kras_codon_117": "WT",
+"SR386_nras_ex_2": "WT",
+"SR386_nras_ex_3": "WT",
+"SR386_braf_mutant_status": "WT",
+"SR386_mmr_ihc": "NO LOSS",
+"SR386_mmr_loss_binary": 0,
+"SR386_primary_metastatic": "P",
+"SR386_stage": "3C",
+"SR386_stage_subgroup": "3C",
+"SR386_pT": "ypT3",
+"SR386_pN": "ypN2",
+"SR386_tumour_type": "A/C",
+"SR386_differentiation": "Mod",
+"SR386_peri_surface_involved": "N",
+"SR386_distance_to_peritoneum_macroscopic_measurement": "Not measured",
+"SR386_em_lvi": "N",
+"SR386_pre-op_radio": "Y",
+"SR386_pre-op_chemo": "N",
+"source_image": "SR386_WSIs/SR386_40X_HE_T554_01.czi",
+"Description": "OME-NGFF v0.5 sharded-Zarr-v3 conversion of SR386_40X_HE_T554_01.czi"
+}
+}
+}
+],
+"label": "SR386_40X_HE_T554_01 (OME-Zarr)",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "14746085-baad-454e-8f64-ec02859aa745",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "005fdfeb-46fc-4a2d-89be-dba0707b7557"
+}
+}
+],
+"image_format": ".ome.zarr.zip",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD1285/ome-zarr/SR386_40X_HE_T554_01.ome.zarr.zip"
+],
+"total_size_in_bytes": 28780839127,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "005fdfeb-46fc-4a2d-89be-dba0707b7557"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "e3beb5a7-5af5-412c-8120-7ae09b944caa",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': '14746085-baad-454e-8f64-ec02859aa745', 'conversion_function': 'convert_zipped_ome_zarr_archive', 'conversion_config': {}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD1285/005fdfeb-46fc-4a2d-89be-dba0707b7557/e3beb5a7-5af5-412c-8120-7ae09b944caa.ome.zarr"
+],
+"total_size_in_bytes": 28780672135,
+"voxel_physical_size_x": 1.1123987969912644e-7,
+"voxel_physical_size_y": 1.1123987969912644e-7,
+"voxel_physical_size_z": 1,
+"size_x": 150028,
+"size_y": 194610,
+"size_z": 1,
+"size_c": 3,
+"size_t": 1,
+"image_viewer_setting": [],
+"representation_of_uuid": "005fdfeb-46fc-4a2d-89be-dba0707b7557"
+}
+],
+"total_physical_size_x": 0.016689096671500543,
+"total_physical_size_y": 0.021648392988246997,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD1285",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2024-07-24",
+"study_title": "SurGen: 1020 H&E-stained Whole Slide Images With Survival and Genetic Markers",
+"dataset_title": "H&E whole slide images (OME-Zarr)",
+"total_size_in_bytes": 28780839127,
+"file_path": [
+"ome-zarr/SR386_40X_HE_T554_01.ome.zarr.zip"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"bright-field microscopy"
+],
+"annotation_type": null
+},
+{
+"uuid": "00639170-4b18-4077-8167-19115d65efb8",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "f16f516c-78a7-4997-93ff-ea643b3783fa"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"case_id": 368,
+"SR386_died_within_5_years": 1,
+"SR386_days_till_death": "76",
+"SR386_crc_primary_cause_of_death": 1,
+"SR386_age_at_diagnosis": 80,
+"SR386_sex": "F",
+"SR386_site_of_tumour": "caecum",
+"SR386_site_of_tumour_grouping": "caecum",
+"SR386_kras_ex_2": "WT",
+"SR386_kras_ex_3": "WT",
+"SR386_kras_codon_117": "WT",
+"SR386_nras_ex_2": "WT",
+"SR386_nras_ex_3": "WT",
+"SR386_braf_mutant_status": "M (V600E)",
+"SR386_mmr_ihc": "MLH1, PMS2 LOSS",
+"SR386_mmr_loss_binary": 1,
+"SR386_primary_metastatic": "P",
+"SR386_stage": "4",
+"SR386_stage_subgroup": "4",
+"SR386_pT": "pT3",
+"SR386_pN": "N2",
+"SR386_pM": "M1",
+"SR386_tumour_type": "A/C (Medullary)",
+"SR386_differentiation": "Poor",
+"SR386_peri_surface_involved": "N",
+"SR386_distance_to_peritoneum_macroscopic_measurement": "0.2mm",
+"SR386_em_lvi": "N",
+"SR386_pre-op_radio": "-",
+"SR386_pre-op_chemo": "-",
+"source_image": "SR386_WSIs/SR386_40X_HE_T368_01.czi",
+"Description": "OME-NGFF v0.5 sharded-Zarr-v3 conversion of SR386_40X_HE_T368_01.czi"
+}
+}
+}
+],
+"label": "SR386_40X_HE_T368_01 (OME-Zarr)",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "db98baf8-5b9b-4254-baa7-cc44db9c16ba",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "00639170-4b18-4077-8167-19115d65efb8"
+}
+}
+],
+"image_format": ".ome.zarr.zip",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD1285/ome-zarr/SR386_40X_HE_T368_01.ome.zarr.zip"
+],
+"total_size_in_bytes": 59294622595,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "00639170-4b18-4077-8167-19115d65efb8"
+}
+],
+"total_physical_size_x": null,
+"total_physical_size_y": null,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD1285",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2024-07-24",
+"study_title": "SurGen: 1020 H&E-stained Whole Slide Images With Survival and Genetic Markers",
+"dataset_title": "H&E whole slide images (OME-Zarr)",
+"total_size_in_bytes": 59294622595,
+"file_path": [
+"ome-zarr/SR386_40X_HE_T368_01.ome.zarr.zip"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"bright-field microscopy"
+],
+"annotation_type": null
+}
+],
+"matching_images": 1020,
+"matching_images_relation": "eq"
+},
+{
+"submission_dataset_uuid": "683463ec-9739-404b-b1e5-b932f823b24e",
+"dataset_title": "H&E whole slide images",
+"images": [
+{
+"uuid": "004fb3bd-428b-4385-a9dd-7dbc94fba137",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "cc273b0f-a52c-4734-bd29-3870b1185278"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"case_id": 175,
+"SR1482_tumour_site": "rectosigmoid",
+"SR1482_stage_notes": "pT4a N2b",
+"SR1482_pT": "pT4a",
+"SR1482_pN": "N2b",
+"SR1482_sex": "M",
+"SR1482_age": 68,
+"SR1482_MMR": "Not performed",
+"SR1482_MSI": "No MSI",
+"SR1482_KRAS": "No mutation",
+"SR1482_NRAS": "No mutation",
+"SR1482_BRAF": "No mutation"
+}
+}
+}
+],
+"label": "SR1482_40X_HE_T175_01 (CZI)",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "3496bb3d-e016-4069-bf96-bce8774a10ed",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "004fb3bd-428b-4385-a9dd-7dbc94fba137"
+}
+}
+],
+"image_format": ".czi",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD1285/SR1482_WSIs/SR1482_40X_HE_T175_01.czi"
+],
+"total_size_in_bytes": 10133587296,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "004fb3bd-428b-4385-a9dd-7dbc94fba137"
+}
+],
+"total_physical_size_x": null,
+"total_physical_size_y": null,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD1285",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2024-07-24",
+"study_title": "SurGen: 1020 H&E-stained Whole Slide Images With Survival and Genetic Markers",
+"dataset_title": "H&E whole slide images",
+"total_size_in_bytes": 10133587296,
+"file_path": [
+"SR1482_WSIs/SR1482_40X_HE_T175_01.czi"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"bright-field microscopy"
+],
+"annotation_type": null
+},
+{
+"uuid": "008757a4-28f7-4108-a9ab-2e07024440bc",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "18854cbc-e63b-4f75-8304-ffe9482d5c7c"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"case_id": 14,
+"SR1482_tumour_site": "ileocaecal valve biopsy",
+"SR1482_sex": "M",
+"SR1482_age": 31,
+"SR1482_MMR": "No Loss",
+"SR1482_MSI": "Not performed",
+"SR1482_KRAS": "c.35G>A p.(Gly12Asp)",
+"SR1482_NRAS": "Not performed",
+"SR1482_BRAF": "No mutation"
+}
+}
+}
+],
+"label": "SR1482_40X_HE_T014_01 (CZI)",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "c3f4ac93-68d0-45ac-9f38-9746b6529c5d",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "008757a4-28f7-4108-a9ab-2e07024440bc"
+}
+}
+],
+"image_format": ".czi",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD1285/SR1482_WSIs/SR1482_40X_HE_T014_01.czi"
+],
+"total_size_in_bytes": 985525248,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "008757a4-28f7-4108-a9ab-2e07024440bc"
+}
+],
+"total_physical_size_x": null,
+"total_physical_size_y": null,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD1285",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2024-07-24",
+"study_title": "SurGen: 1020 H&E-stained Whole Slide Images With Survival and Genetic Markers",
+"dataset_title": "H&E whole slide images",
+"total_size_in_bytes": 985525248,
+"file_path": [
+"SR1482_WSIs/SR1482_40X_HE_T014_01.czi"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"bright-field microscopy"
+],
+"annotation_type": null
+},
+{
+"uuid": "00f17580-d694-4618-94c2-afd243e2d272",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "516c5f25-e15c-498e-a274-fde7f925505b"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"case_id": 436,
+"SR386_died_within_5_years": 0,
+"SR386_days_till_death": "Alive",
+"SR386_age_at_diagnosis": 77,
+"SR386_sex": "M",
+"SR386_site_of_tumour": "rectosigmoid",
+"SR386_site_of_tumour_grouping": "rectum",
+"SR386_kras_ex_2": "M (G12D)",
+"SR386_kras_ex_3": "WT",
+"SR386_kras_codon_117": "WT",
+"SR386_nras_ex_2": "WT",
+"SR386_nras_ex_3": "WT",
+"SR386_braf_mutant_status": "WT",
+"SR386_mmr_ihc": "MLH1, PMS2 LOSS",
+"SR386_mmr_loss_binary": 1,
+"SR386_primary_metastatic": "P",
+"SR386_stage": "2",
+"SR386_stage_subgroup": "2A",
+"SR386_pT": "pT3",
+"SR386_pN": "N0",
+"SR386_tumour_type": "A/C",
+"SR386_differentiation": "Mod",
+"SR386_peri_surface_involved": "N",
+"SR386_distance_to_peritoneum_macroscopic_measurement": "4mm",
+"SR386_em_lvi": "N",
+"SR386_pre-op_radio": "-",
+"SR386_pre-op_chemo": "-"
+}
+}
+}
+],
+"label": "SR386_40X_HE_T436_01 (CZI)",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "1eca3507-feb1-4c80-a774-5745b9b09ad5",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "00f17580-d694-4618-94c2-afd243e2d272"
+}
+}
+],
+"image_format": ".czi",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD1285/SR386_WSIs/SR386_40X_HE_T436_01.czi"
+],
+"total_size_in_bytes": 4295995136,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "00f17580-d694-4618-94c2-afd243e2d272"
+}
+],
+"total_physical_size_x": null,
+"total_physical_size_y": null,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD1285",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2024-07-24",
+"study_title": "SurGen: 1020 H&E-stained Whole Slide Images With Survival and Genetic Markers",
+"dataset_title": "H&E whole slide images",
+"total_size_in_bytes": 4295995136,
+"file_path": [
+"SR386_WSIs/SR386_40X_HE_T436_01.czi"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"bright-field microscopy"
+],
+"annotation_type": null
+}
+],
+"matching_images": 1020,
+"matching_images_relation": "eq"
+}
+]
+},
+{
+"accession_id": "S-BIAD1347",
+"study_title": "Single-molecule imaging and molecular dynamics simulations reveal early activation of the MET receptor in situ",
+"matching_images": 1025,
+"matching_images_relation": "eq",
+"datasets": [
+{
+"submission_dataset_uuid": "00799dc9-05f2-476d-b823-ec111fc4bf71",
+"dataset_title": "dSTORM",
+"images": [
+{
+"uuid": "002e8209-7eec-4a0a-8852-b33ab4bee28c",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "c51908b5-dac9-42dd-b36a-77c2ee200d67"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"Cell line": "Huh7.5",
+"Primary antibody": "goat anti-MET (#AF276, R&D Systems)",
+"Secondary antibody": "AF 647 rabbit@goat (#A-21446, Invitrogen)",
+"Comment": "widefield image"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD1347/002e8209-7eec-4a0a-8852-b33ab4bee28c/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "MET_dSTORM/Huh7.5/positive/231106_Huh7.5_MET_pos_cell_2/231106_Huh7.5_MET_pos_cell2_wf.tif",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "91c0a582-b82c-47cb-99f1-ca17ae1f5d9a",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "002e8209-7eec-4a0a-8852-b33ab4bee28c"
+}
+}
+],
+"image_format": ".tif",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD1347/MET_dSTORM/Huh7.5/positive/231106_Huh7.5_MET_pos_cell_2/231106_Huh7.5_MET_pos_cell2_wf.tif"
+],
+"total_size_in_bytes": 180229,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "002e8209-7eec-4a0a-8852-b33ab4bee28c"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "f48fbf69-010a-4d2c-853c-9cbff04e325e",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': '91c0a582-b82c-47cb-99f1-ca17ae1f5d9a', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '1', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '1024', '--tile-width', '1024']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD1347/002e8209-7eec-4a0a-8852-b33ab4bee28c/f48fbf69-010a-4d2c-853c-9cbff04e325e.ome.zarr/0"
+],
+"total_size_in_bytes": 181946,
+"voxel_physical_size_x": 1.5800002306800337e-7,
+"voxel_physical_size_y": 1.5800002306800337e-7,
+"voxel_physical_size_z": 1,
+"size_x": 300,
+"size_y": 300,
+"size_z": 1,
+"size_c": 1,
+"size_t": 1,
+"image_viewer_setting": [],
+"representation_of_uuid": "002e8209-7eec-4a0a-8852-b33ab4bee28c"
+}
+],
+"total_physical_size_x": 0.00004740000692040101,
+"total_physical_size_y": 0.00004740000692040101,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD1347",
+"licence_details": {
+"uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+"label": "CC0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg"
+},
+"study_release_date": "2024-09-01",
+"study_title": "Single-molecule imaging and molecular dynamics simulations reveal early activation of the MET receptor in situ",
+"dataset_title": "dSTORM",
+"total_size_in_bytes": 180229,
+"file_path": [
+"MET_dSTORM/Huh7.5/positive/231106_Huh7.5_MET_pos_cell_2/231106_Huh7.5_MET_pos_cell2_wf.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"dSTORM",
+"Single-molecule localization microscopy",
+"SMLM",
+"direct stochastic optical reconstruction microscopy"
+],
+"annotation_type": null
+},
+{
+"uuid": "01007475-a675-48fc-87fb-6f1b7582b19b",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "8ce25fe3-24f8-4c90-8375-5093ec658d39"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"Cell line": "Huh7.5",
+"Primary antibody": "goat anti-MET (#AF276, R&D Systems)",
+"Secondary antibody": "AF 647 rabbit@goat (#A-21446, Invitrogen)",
+"Comment": "brightfield image"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD1347/01007475-a675-48fc-87fb-6f1b7582b19b/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "MET_dSTORM/Huh7.5/positive/231107_Huh7.5_MET_pos_cell_4/231107_Huh7.5_MET_pos_cell4_dl.tif",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "b04c1134-37c0-48a5-8404-75e585914758",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "01007475-a675-48fc-87fb-6f1b7582b19b"
+}
+}
+],
+"image_format": ".tif",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD1347/MET_dSTORM/Huh7.5/positive/231107_Huh7.5_MET_pos_cell_4/231107_Huh7.5_MET_pos_cell4_dl.tif"
+],
+"total_size_in_bytes": 205028,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "01007475-a675-48fc-87fb-6f1b7582b19b"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "4a4dc27b-f7ba-4a7e-8722-1472abdbfa88",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': 'b04c1134-37c0-48a5-8404-75e585914758', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '1', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '1024', '--tile-width', '1024']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD1347/01007475-a675-48fc-87fb-6f1b7582b19b/4a4dc27b-f7ba-4a7e-8722-1472abdbfa88.ome.zarr/0"
+],
+"total_size_in_bytes": 233046,
+"voxel_physical_size_x": 1.5800002306800337e-7,
+"voxel_physical_size_y": 1.5800002306800337e-7,
+"voxel_physical_size_z": 1,
+"size_x": 320,
+"size_y": 320,
+"size_z": 1,
+"size_c": 1,
+"size_t": 1,
+"image_viewer_setting": [],
+"representation_of_uuid": "01007475-a675-48fc-87fb-6f1b7582b19b"
+}
+],
+"total_physical_size_x": 0.00005056000738176108,
+"total_physical_size_y": 0.00005056000738176108,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD1347",
+"licence_details": {
+"uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+"label": "CC0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg"
+},
+"study_release_date": "2024-09-01",
+"study_title": "Single-molecule imaging and molecular dynamics simulations reveal early activation of the MET receptor in situ",
+"dataset_title": "dSTORM",
+"total_size_in_bytes": 205028,
+"file_path": [
+"MET_dSTORM/Huh7.5/positive/231107_Huh7.5_MET_pos_cell_4/231107_Huh7.5_MET_pos_cell4_dl.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"dSTORM",
+"Single-molecule localization microscopy",
+"SMLM",
+"direct stochastic optical reconstruction microscopy"
+],
+"annotation_type": null
+},
+{
+"uuid": "011efd77-bb0e-402b-a28b-ff7107d19948",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "0ee3da63-67d4-42c9-8bd0-bb1eca9eb766"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"Cell line": "23132/87",
+"Primary antibody": "-",
+"Secondary antibody": "AF 647 rabbit@goat (#A-21446, Invitrogen)",
+"Comment": "brightfield image"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD1347/011efd77-bb0e-402b-a28b-ff7107d19948/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "MET_dSTORM/23132-87/negative/231013_23132_MET_neg_cell_3/231013_23132_MET_neg_cell3_dl.tif",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "1acbe702-c253-49a3-9df3-15187a40179a",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "011efd77-bb0e-402b-a28b-ff7107d19948"
+}
+}
+],
+"image_format": ".tif",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD1347/MET_dSTORM/23132-87/negative/231013_23132_MET_neg_cell_3/231013_23132_MET_neg_cell3_dl.tif"
+],
+"total_size_in_bytes": 180228,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "011efd77-bb0e-402b-a28b-ff7107d19948"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "23fe2d3a-7523-4b5e-bb70-0364a14a7075",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': '1acbe702-c253-49a3-9df3-15187a40179a', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '1', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '1024', '--tile-width', '1024']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD1347/011efd77-bb0e-402b-a28b-ff7107d19948/23fe2d3a-7523-4b5e-bb70-0364a14a7075.ome.zarr/0"
+],
+"total_size_in_bytes": 210094,
+"voxel_physical_size_x": 1.5800002306800337e-7,
+"voxel_physical_size_y": 1.5800002306800337e-7,
+"voxel_physical_size_z": 1,
+"size_x": 300,
+"size_y": 300,
+"size_z": 1,
+"size_c": 1,
+"size_t": 1,
+"image_viewer_setting": [],
+"representation_of_uuid": "011efd77-bb0e-402b-a28b-ff7107d19948"
+}
+],
+"total_physical_size_x": 0.00004740000692040101,
+"total_physical_size_y": 0.00004740000692040101,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD1347",
+"licence_details": {
+"uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+"label": "CC0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg"
+},
+"study_release_date": "2024-09-01",
+"study_title": "Single-molecule imaging and molecular dynamics simulations reveal early activation of the MET receptor in situ",
+"dataset_title": "dSTORM",
+"total_size_in_bytes": 180228,
+"file_path": [
+"MET_dSTORM/23132-87/negative/231013_23132_MET_neg_cell_3/231013_23132_MET_neg_cell3_dl.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"dSTORM",
+"Single-molecule localization microscopy",
+"SMLM",
+"direct stochastic optical reconstruction microscopy"
+],
+"annotation_type": null
+}
+],
+"matching_images": 474,
+"matching_images_relation": "eq"
+},
+{
+"submission_dataset_uuid": "5595e6d9-3ad5-44a2-b8ab-4c57dfecb7c7",
+"dataset_title": "smFRET",
+"images": [
+{
+"uuid": "008976af-429b-461c-bdd7-8caf54d0ffe1",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "db443687-0dae-4662-8d19-2fec108f55fc"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"Comment": "TIRF imaging",
+"Labelling/Treatment": "TetraSpecks TM"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD1347/008976af-429b-461c-bdd7-8caf54d0ffe1/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "MET_InlB_smFRET_live_cells/240623_beads_1_f.tif",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "1e00b1df-5a49-4f50-b34b-6f46d0f4dd62",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "008976af-429b-461c-bdd7-8caf54d0ffe1"
+}
+}
+],
+"image_format": ".tif",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD1347/MET_InlB_smFRET_live_cells/240623_beads_1_f.tif"
+],
+"total_size_in_bytes": 25924706,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "008976af-429b-461c-bdd7-8caf54d0ffe1"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "766ff909-b85e-4d41-a1f8-133d9dd2b492",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': '1e00b1df-5a49-4f50-b34b-6f46d0f4dd62', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '64', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '64', '--tile-width', '64']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD1347/008976af-429b-461c-bdd7-8caf54d0ffe1/766ff909-b85e-4d41-a1f8-133d9dd2b492.ome.zarr/0"
+],
+"total_size_in_bytes": 23088877,
+"voxel_physical_size_x": 2.3283064379163422e-12,
+"voxel_physical_size_y": 2.3283064379163422e-12,
+"voxel_physical_size_z": 1,
+"size_x": 512,
+"size_y": 253,
+"size_z": 100,
+"size_c": 1,
+"size_t": 1,
+"image_viewer_setting": [],
+"representation_of_uuid": "008976af-429b-461c-bdd7-8caf54d0ffe1"
+}
+],
+"total_physical_size_x": 1.1920928962131672e-9,
+"total_physical_size_y": 5.890615287928346e-10,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD1347",
+"licence_details": {
+"uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+"label": "CC0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg"
+},
+"study_release_date": "2024-09-01",
+"study_title": "Single-molecule imaging and molecular dynamics simulations reveal early activation of the MET receptor in situ",
+"dataset_title": "smFRET",
+"total_size_in_bytes": 25924706,
+"file_path": [
+"MET_InlB_smFRET_live_cells/240623_beads_1_f.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"smFRET",
+"single-molecule FRET",
+"FRET",
+"recovery after photobleaching",
+"smFRET-RAP"
+],
+"annotation_type": null
+},
+{
+"uuid": "0156f04c-20ec-4c0c-ad85-ddd98f17b05a",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "d1365493-7b5a-46ca-8a6c-6bb697bad372"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"Comment": "TIRF imaging",
+"Labelling/Treatment": "TetraSpecks TM"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD1347/0156f04c-20ec-4c0c-ad85-ddd98f17b05a/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "MET_InlB_smFRET_live_cells/240623_beads_2_f.tif",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "616757fb-2d8c-4b93-a530-cd2527b026bf",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "0156f04c-20ec-4c0c-ad85-ddd98f17b05a"
+}
+}
+],
+"image_format": ".tif",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD1347/MET_InlB_smFRET_live_cells/240623_beads_2_f.tif"
+],
+"total_size_in_bytes": 25924706,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "0156f04c-20ec-4c0c-ad85-ddd98f17b05a"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "f72803e5-b77c-4b26-be57-8ecae4c02fbf",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': '616757fb-2d8c-4b93-a530-cd2527b026bf', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '64', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '64', '--tile-width', '64']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD1347/0156f04c-20ec-4c0c-ad85-ddd98f17b05a/f72803e5-b77c-4b26-be57-8ecae4c02fbf.ome.zarr/0"
+],
+"total_size_in_bytes": 23350806,
+"voxel_physical_size_x": 2.3283064379163422e-12,
+"voxel_physical_size_y": 2.3283064379163422e-12,
+"voxel_physical_size_z": 1,
+"size_x": 512,
+"size_y": 253,
+"size_z": 100,
+"size_c": 1,
+"size_t": 1,
+"image_viewer_setting": [],
+"representation_of_uuid": "0156f04c-20ec-4c0c-ad85-ddd98f17b05a"
+}
+],
+"total_physical_size_x": 1.1920928962131672e-9,
+"total_physical_size_y": 5.890615287928346e-10,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD1347",
+"licence_details": {
+"uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+"label": "CC0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg"
+},
+"study_release_date": "2024-09-01",
+"study_title": "Single-molecule imaging and molecular dynamics simulations reveal early activation of the MET receptor in situ",
+"dataset_title": "smFRET",
+"total_size_in_bytes": 25924706,
+"file_path": [
+"MET_InlB_smFRET_live_cells/240623_beads_2_f.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"smFRET",
+"single-molecule FRET",
+"FRET",
+"recovery after photobleaching",
+"smFRET-RAP"
+],
+"annotation_type": null
+},
+{
+"uuid": "07407bdb-347b-4784-99a0-0578e3a62c2e",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "300fd001-b413-4a37-b362-4ed1ad285911"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"Comment": "smFRET",
+"Labelling/Treatment": "5 nM Cy3B-T-InlB321, 5 nM ATTO 647N-T-InlB321"
+}
+}
+},
+{
+"provenance": "bia_image_conversion",
+"name": "image_thumbnail_uri",
+"value": {
+"256": {
+"uri": "https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD1347/07407bdb-347b-4784-99a0-0578e3a62c2e/thumbnail_256_256.png",
+"size": 256
+}
+}
+}
+],
+"label": "MET_InlB_smFRET_live_cells/TT/240623CS3cell1_08.tif",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "a527a191-da1b-44bc-93a5-e42b2aeb1a0a",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "07407bdb-347b-4784-99a0-0578e3a62c2e"
+}
+}
+],
+"image_format": ".tif",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD1347/MET_InlB_smFRET_live_cells/TT/240623CS3cell1_08.tif"
+],
+"total_size_in_bytes": 1036984107,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "07407bdb-347b-4784-99a0-0578e3a62c2e"
+},
+{
+"object_creator": "bia_image_conversion",
+"uuid": "6c14c9fb-65d4-4766-937b-6a07fde63db8",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_image_conversion",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "{'image_representation_of_submitted_by_uploader': 'a527a191-da1b-44bc-93a5-e42b2aeb1a0a', 'conversion_function': {'conversion_function': 'bioformats2raw', 'version': '0.13.0-SNAPSHOT'}, 'conversion_config': {'bioformats2raw_build_id': 'bioformats2raw-0.13.0-SNAPSHOT-shardpatch-51a5d48', 'bioformats2raw_jar_sha256': 'f2fdb7339387ade1f5a99709ce57ca4bad334858504428a3f3553c1cbd579d21', 'bioformats2raw_options': ['--chunk-depth', '64', '--compression', 'zstd', '--compression-properties', 'level=3', '--compression-properties', 'checksum=true', '--downsample-type', 'AREA', '--ngff-version', '0.5', '--shard-depth', '256', '--shard-height', '2048', '--shard-width', '2048', '--target-min-size', '256', '--tile-height', '64', '--tile-width', '64']}}"
+}
+}
+],
+"image_format": ".ome.zarr",
+"file_uri": [
+"https://livingobjects.ebi.ac.uk/bioimaging-integrator-data/S-BIAD1347/07407bdb-347b-4784-99a0-0578e3a62c2e/6c14c9fb-65d4-4766-937b-6a07fde63db8.ome.zarr/0"
+],
+"total_size_in_bytes": 988622610,
+"voxel_physical_size_x": 2.3283064379163422e-12,
+"voxel_physical_size_y": 2.3283064379163422e-12,
+"voxel_physical_size_z": 1,
+"size_x": 512,
+"size_y": 253,
+"size_z": 4000,
+"size_c": 1,
+"size_t": 1,
+"image_viewer_setting": [],
+"representation_of_uuid": "07407bdb-347b-4784-99a0-0578e3a62c2e"
+}
+],
+"total_physical_size_x": 1.1920928962131672e-9,
+"total_physical_size_y": 5.890615287928346e-10,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD1347",
+"licence_details": {
+"uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+"label": "CC0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg"
+},
+"study_release_date": "2024-09-01",
+"study_title": "Single-molecule imaging and molecular dynamics simulations reveal early activation of the MET receptor in situ",
+"dataset_title": "smFRET",
+"total_size_in_bytes": 1036984107,
+"file_path": [
+"MET_InlB_smFRET_live_cells/TT/240623CS3cell1_08.tif"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"smFRET",
+"single-molecule FRET",
+"FRET",
+"recovery after photobleaching",
+"smFRET-RAP"
+],
+"annotation_type": null
+}
+],
+"matching_images": 122,
+"matching_images_relation": "eq"
+}
+]
+},
+{
+"accession_id": "S-BIAD3606",
+"study_title": "Single-molecule imaging reveals RNA polymerase II dynamics and TAF1-dependent promoter-proximal pause release",
+"matching_images": 197,
+"matching_images_relation": "eq",
+"datasets": [
+{
+"submission_dataset_uuid": "3497b27a-0055-4dc2-b398-4383d4afb8ea",
+"dataset_title": "Raw single-molecule imaging film",
+"images": [
+{
+"uuid": "0036627a-72c3-4902-99e4-041d2d4fcc8f",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "601c5fef-a9d4-4ceb-8baa-9a1525c0f425"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"Condition": "HaloPROTAC3 300 nM 2 hours",
+"Channel": "561 nm",
+"Factor_imaged": "Pol II",
+"Description": "Raw imaging data"
+}
+}
+}
+],
+"label": "HaloPROTAC3 300nM 2hr 2025-05-20 R1 FOV 2",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "0102f6fb-69c6-4006-9f07-304ea1fcab90",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "0036627a-72c3-4902-99e4-041d2d4fcc8f"
+}
+}
+],
+"image_format": ".ome.tf2",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3606/NCOMMS-25-105772/HaloPROTAC3_300nM_2hr/05.20.2025_R1/Raw_files/FOV_2_561TIRF.ome.tf2"
+],
+"total_size_in_bytes": 1441099713,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "0036627a-72c3-4902-99e4-041d2d4fcc8f"
+}
+],
+"total_physical_size_x": null,
+"total_physical_size_y": null,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD3606",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2026-06-12",
+"study_title": "Single-molecule imaging reveals RNA polymerase II dynamics and TAF1-dependent promoter-proximal pause release",
+"dataset_title": "Raw single-molecule imaging film",
+"total_size_in_bytes": 1441099713,
+"file_path": [
+"NCOMMS-25-105772/HaloPROTAC3_300nM_2hr/05.20.2025_R1/Raw_files/FOV_2_561TIRF.ome.tf2"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"microscopy",
+"fluorescence microscopy",
+"time lapse microscopy"
+],
+"annotation_type": null
+},
+{
+"uuid": "00bff5e5-2af8-4a03-a4c1-ebed0ef3de4c",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "5e9324b9-424f-4b15-98a0-34eb7043db5f f74879c5-d0a9-4218-8d41-1ec74a81f380"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"Condition": "DMSO 2 hours",
+"Channel": [
+"561 nm",
+"646 nm"
+],
+"Factor_imaged": [
+"Pol II",
+"TAF1"
+],
+"Description": "Raw imaging data",
+"filename_c_index": [
+1,
+2
+]
+}
+}
+}
+],
+"label": "DMSO 2hr 2025-12-07 FOV 6",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "74a99e7f-ec5f-4b5c-8641-60791803d37b",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "00bff5e5-2af8-4a03-a4c1-ebed0ef3de4c"
+}
+}
+],
+"image_format": ".ome.tf2",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3606/NCOMMS-25-105772/DMSO_2hr/12.07.2025/Raw_files/FOV_6_w1nh561-646tsTIRF.ome.tf2",
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3606/NCOMMS-25-105772/DMSO_2hr/12.07.2025/Raw_files/FOV_6_w2nh639-561tsTIRF.ome.tf2"
+],
+"total_size_in_bytes": 2881886178,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "00bff5e5-2af8-4a03-a4c1-ebed0ef3de4c"
+}
+],
+"total_physical_size_x": null,
+"total_physical_size_y": null,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD3606",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2026-06-12",
+"study_title": "Single-molecule imaging reveals RNA polymerase II dynamics and TAF1-dependent promoter-proximal pause release",
+"dataset_title": "Raw single-molecule imaging film",
+"total_size_in_bytes": 2881886178,
+"file_path": [
+"NCOMMS-25-105772/DMSO_2hr/12.07.2025/Raw_files/FOV_6_w1nh561-646tsTIRF.ome.tf2",
+"NCOMMS-25-105772/DMSO_2hr/12.07.2025/Raw_files/FOV_6_w2nh639-561tsTIRF.ome.tf2"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"microscopy",
+"fluorescence microscopy",
+"time lapse microscopy"
+],
+"annotation_type": null
+},
+{
+"uuid": "0191caef-1476-41b0-bfc9-d4855dd15f9f",
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "74797372-d833-4966-aacb-19296ced1c87 c531dac5-9edb-4a23-9788-37a5305ec30e"
+}
+},
+{
+"provenance": "bia_ingest",
+"name": "attributes_from_file_reference",
+"value": {
+"attributes": {
+"biostudies_type": "file",
+"Condition": "Cell cycle/PCNA imaging",
+"Channel": [
+"561 nm",
+"646 nm"
+],
+"Factor_imaged": [
+"PCNA",
+"Pol II"
+],
+"Description": "Raw imaging data",
+"filename_c_index": [
+1,
+2
+]
+}
+}
+}
+],
+"label": "Pol II PCNA 2025-06-26 R1 FOV 7",
+"representation": [
+{
+"object_creator": "bia_ingest",
+"uuid": "6d45ef27-ed4c-4136-838f-494e74ce9851",
+"version": 0,
+"model": {
+"type_name": "ImageRepresentation",
+"version": 4
+},
+"additional_metadata": [
+{
+"provenance": "bia_ingest",
+"name": "uuid_unique_input",
+"value": {
+"uuid_unique_input": "0191caef-1476-41b0-bfc9-d4855dd15f9f"
+}
+}
+],
+"image_format": ".ome.tf2",
+"file_uri": [
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3606/NCOMMS-25-105772/Pol_II_PCNA/06.26.2025_R1/Raw_files/FOV_7_w1nh561-646tsTIRF.ome.tf2",
+"https://www.ebi.ac.uk/biostudies/files/S-BIAD3606/NCOMMS-25-105772/Pol_II_PCNA/06.26.2025_R1/Raw_files/FOV_7_w2nh639-561tsTIRF.ome.tf2"
+],
+"total_size_in_bytes": 2881885130,
+"voxel_physical_size_x": null,
+"voxel_physical_size_y": null,
+"voxel_physical_size_z": null,
+"size_x": null,
+"size_y": null,
+"size_z": null,
+"size_c": null,
+"size_t": null,
+"image_viewer_setting": [],
+"representation_of_uuid": "0191caef-1476-41b0-bfc9-d4855dd15f9f"
+}
+],
+"total_physical_size_x": null,
+"total_physical_size_y": null,
+"total_physical_size_z": null,
+"accession_id": "S-BIAD3606",
+"licence_details": {
+"uri": "https://creativecommons.org/licenses/by/4.0/",
+"label": "CC BY 4.0",
+"logo_uri": "http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg"
+},
+"study_release_date": "2026-06-12",
+"study_title": "Single-molecule imaging reveals RNA polymerase II dynamics and TAF1-dependent promoter-proximal pause release",
+"dataset_title": "Raw single-molecule imaging film",
+"total_size_in_bytes": 2881885130,
+"file_path": [
+"NCOMMS-25-105772/Pol_II_PCNA/06.26.2025_R1/Raw_files/FOV_7_w1nh561-646tsTIRF.ome.tf2",
+"NCOMMS-25-105772/Pol_II_PCNA/06.26.2025_R1/Raw_files/FOV_7_w2nh639-561tsTIRF.ome.tf2"
+],
+"organism_classification": [
+{
+"additional_metadata": [],
+"common_name": "human",
+"scientific_name": "Homo sapiens",
+"ncbi_id": null
+}
+],
+"imaging_method": [
+"microscopy",
+"fluorescence microscopy",
+"time lapse microscopy"
+],
+"annotation_type": null
+}
+],
+"matching_images": 197,
+"matching_images_relation": "eq"
+}
+]
+}
+],
+"facets": {
+"scientific_name": {
+"doc_count_error_upper_bound": 0,
+"sum_other_doc_count": 8,
+"buckets": [
+{
+"key": "homo sapiens",
+"doc_count": 22599
+},
+{
+"key": "candida albicans",
+"doc_count": 73
+},
+{
+"key": "mus musculus",
+"doc_count": 47
+},
+{
+"key": "plasmodium falciparum",
+"doc_count": 15
+},
+{
+"key": "danio rerio",
+"doc_count": 9
+},
+{
+"key": "ancylostoma ceylanicum",
+"doc_count": 5
+},
+{
+"key": "callithrix jacchus",
+"doc_count": 5
+},
+{
+"key": "macaca fascicularis",
+"doc_count": 5
+},
+{
+"key": "simulated data",
+"doc_count": 5
+},
+{
+"key": "strongyloides ratti",
+"doc_count": 5
+}
+]
+},
+"image_format": {
+"doc_count_error_upper_bound": 0,
+"sum_other_doc_count": 315,
+"buckets": [
+{
+"key": "ome.zarr",
+"doc_count": 20133
+},
+{
+"key": "tif",
+"doc_count": 17723
+},
+{
+"key": "czi",
+"doc_count": 1674
+},
+{
+"key": "ome.zarr.zip",
+"doc_count": 1044
+},
+{
+"key": "tiff",
+"doc_count": 841
+},
+{
+"key": "nd2",
+"doc_count": 399
+},
+{
+"key": "png",
+"doc_count": 366
+},
+{
+"key": "ome.tf2",
+"doc_count": 197
+},
+{
+"key": "jpg",
+"doc_count": 112
+},
+{
+"key": "zip",
+"doc_count": 74
+}
+]
+},
+"imaging_method": {
+"doc_count_error_upper_bound": 0,
+"sum_other_doc_count": 5827,
+"buckets": [
+{
+"key": "fluorescence microscopy",
+"doc_count": 12300
+},
+{
+"key": "tirf",
+"doc_count": 2651
+},
+{
+"key": "upaint",
+"doc_count": 2400
+},
+{
+"key": "bright-field microscopy",
+"doc_count": 2173
+},
+{
+"key": "confocal microscopy",
+"doc_count": 2087
+},
+{
+"key": "spinning disk confocal microscopy",
+"doc_count": 1464
+},
+{
+"key": "cryo-electron tomography",
+"doc_count": 984
+},
+{
+"key": "fret",
+"doc_count": 556
+},
+{
+"key": "single-molecule fret",
+"doc_count": 551
+},
+{
+"key": "smfret",
+"doc_count": 551
+}
+]
+},
+"annotation_method": {
+"doc_count_error_upper_bound": 0,
+"sum_other_doc_count": 0,
+"buckets": [
+{
+"key": "segmentation mask",
+"doc_count": 18
+},
+{
+"key": "class labels",
+"doc_count": 1
+}
+]
+},
+"licence": {
+"doc_count_error_upper_bound": 0,
+"sum_other_doc_count": 0,
+"buckets": [
+{
+"key": "CC BY 4.0",
+"doc_count": 17872
+},
+{
+"key": "CC0",
+"doc_count": 4862
+},
+{
+"key": "CC BY 3.0",
+"doc_count": 5
+}
+]
+},
+"number_of_channels": {
+"buckets": [
+{
+"key": "1",
+"doc_count": 8422
+},
+{
+"key": "2",
+"doc_count": 499
+},
+{
+"key": "3",
+"doc_count": 2214
+},
+{
+"key": "4",
+"doc_count": 7732
+},
+{
+"key": "5",
+"doc_count": 778
+},
+{
+"key": ">5",
+"doc_count": 480
+}
+]
+},
+"image_pixel_x": {
+"buckets": [
+{
+"key": "≤512",
+"doc_count": 5037
+},
+{
+"key": "513-1024",
+"doc_count": 1542
+},
+{
+"key": "1025-2047",
+"doc_count": 9182
+},
+{
+"key": "2048",
+"doc_count": 3102
+},
+{
+"key": "2049-4096",
+"doc_count": 2897
+},
+{
+"key": "4097-8192",
+"doc_count": 177
+},
+{
+"key": ">8192",
+"doc_count": 1085
+}
+]
+},
+"image_pixel_y": {
+"buckets": [
+{
+"key": "≤512",
+"doc_count": 5359
+},
+{
+"key": "513-1024",
+"doc_count": 1360
+},
+{
+"key": "1025-2047",
+"doc_count": 9162
+},
+{
+"key": "2048",
+"doc_count": 3016
+},
+{
+"key": "2049-4096",
+"doc_count": 2848
+},
+{
+"key": "4097-8192",
+"doc_count": 146
+},
+{
+"key": ">8192",
+"doc_count": 1082
+}
+]
+},
+"image_pixel_z": {
+"buckets": [
+{
+"key": "≤512",
+"doc_count": 19948
+},
+{
+"key": "513-1024",
+"doc_count": 41
+},
+{
+"key": "1025-2047",
+"doc_count": 9
+},
+{
+"key": "2048",
+"doc_count": 115
+},
+{
+"key": "2049-4096",
+"doc_count": 115
+},
+{
+"key": "4097-8192",
+"doc_count": 7
+},
+{
+"key": ">8192",
+"doc_count": 5
+}
+]
+},
+"total_size_in_bytes": {
+"buckets": [
+{
+"key": "≤1000000",
+"doc_count": 2476
+},
+{
+"key": "1000000-10000000",
+"doc_count": 1204
+},
+{
+"key": "10000000-100000000",
+"doc_count": 11721
+},
+{
+"key": "100000000-1000000000",
+"doc_count": 4377
+},
+{
+"key": "1000000000-10000000000",
+"doc_count": 4550
+},
+{
+"key": "10000000000-100000000000",
+"doc_count": 1094
+},
+{
+"key": "≥100000000000",
+"doc_count": 56
+}
+]
+},
+"time_steps": {
+"buckets": [
+{
+"key": "1",
+"doc_count": 13575
+},
+{
+"key": "2-10",
+"doc_count": 83
+},
+{
+"key": "11-50",
+"doc_count": 235
+},
+{
+"key": "51-200",
+"doc_count": 3741
+},
+{
+"key": ">200",
+"doc_count": 2387
+}
+]
+},
+"total_physical_size_x": {
+"buckets": [
+{
+"key": "≤0.000000001000000",
+"doc_count": 1
+},
+{
+"key": "0.000000001000000-0.000000010000000",
+"doc_count": 121
+},
+{
+"key": "0.000000010000000-0.000000100000000",
+"doc_count": 0
+},
+{
+"key": "0.000000100000000-0.000000250000000",
+"doc_count": 0
+},
+{
+"key": "0.000000250000000-0.000000500000000",
+"doc_count": 0
+},
+{
+"key": "0.000000500000000-0.000001000000000",
+"doc_count": 0
+},
+{
+"key": "0.000001000000000-0.000005000000000",
+"doc_count": 191
+},
+{
+"key": "0.000005000000000-0.000010000000000",
+"doc_count": 2
+},
+{
+"key": "0.000010000000000-0.001000000000000",
+"doc_count": 3420
+},
+{
+"key": "≥0.001000000000000",
+"doc_count": 12617
+}
+]
+},
+"total_physical_size_y": {
+"buckets": [
+{
+"key": "≤0.000000001000000",
+"doc_count": 122
+},
+{
+"key": "0.000000001000000-0.000000010000000",
+"doc_count": 0
+},
+{
+"key": "0.000000010000000-0.000000100000000",
+"doc_count": 0
+},
+{
+"key": "0.000000100000000-0.000000250000000",
+"doc_count": 0
+},
+{
+"key": "0.000000250000000-0.000000500000000",
+"doc_count": 0
+},
+{
+"key": "0.000000500000000-0.000001000000000",
+"doc_count": 0
+},
+{
+"key": "0.000001000000000-0.000005000000000",
+"doc_count": 14
+},
+{
+"key": "0.000005000000000-0.000010000000000",
+"doc_count": 11
+},
+{
+"key": "0.000010000000000-0.001000000000000",
+"doc_count": 3417
+},
+{
+"key": "≥0.001000000000000",
+"doc_count": 12788
+}
+]
+},
+"total_physical_size_z": {
+"buckets": [
+{
+"key": "≤0.000000001000000",
+"doc_count": 1
+},
+{
+"key": "0.000000001000000-0.000000010000000",
+"doc_count": 1
+},
+{
+"key": "0.000000010000000-0.000000100000000",
+"doc_count": 691
+},
+{
+"key": "0.000000100000000-0.000000250000000",
+"doc_count": 11
+},
+{
+"key": "0.000000250000000-0.000000500000000",
+"doc_count": 110
+},
+{
+"key": "0.000000500000000-0.000001000000000",
+"doc_count": 49
+},
+{
+"key": "0.000001000000000-0.000005000000000",
+"doc_count": 359
+},
+{
+"key": "0.000005000000000-0.000010000000000",
+"doc_count": 483
+},
+{
+"key": "0.000010000000000-0.001000000000000",
+"doc_count": 293
+},
+{
+"key": "≥0.001000000000000",
+"doc_count": 39
+}
+]
+},
+"voxel_physical_size_x": {
+"buckets": [
+{
+"key": "≤0.000000001000000",
+"doc_count": 127
+},
+{
+"key": "0.000000001000000-0.000000010000000",
+"doc_count": 204
+},
+{
+"key": "0.000000010000000-0.000000100000000",
+"doc_count": 885
+},
+{
+"key": "0.000000100000000-0.000000250000000",
+"doc_count": 3236
+},
+{
+"key": "0.000000250000000-0.000000500000000",
+"doc_count": 105
+},
+{
+"key": "0.000000500000000-0.000001000000000",
+"doc_count": 58
+},
+{
+"key": "0.000001000000000-0.000005000000000",
+"doc_count": 217
+},
+{
+"key": "0.000005000000000-0.000010000000000",
+"doc_count": 15
+},
+{
+"key": "0.000010000000000-0.001000000000000",
+"doc_count": 998
+},
+{
+"key": "≥0.001000000000000",
+"doc_count": 13786
+}
+]
+},
+"voxel_physical_size_y": {
+"buckets": [
+{
+"key": "≤0.000000001000000",
+"doc_count": 127
+},
+{
+"key": "0.000000001000000-0.000000010000000",
+"doc_count": 27
+},
+{
+"key": "0.000000010000000-0.000000100000000",
+"doc_count": 870
+},
+{
+"key": "0.000000100000000-0.000000250000000",
+"doc_count": 3237
+},
+{
+"key": "0.000000250000000-0.000000500000000",
+"doc_count": 119
+},
+{
+"key": "0.000000500000000-0.000001000000000",
+"doc_count": 58
+},
+{
+"key": "0.000001000000000-0.000005000000000",
+"doc_count": 219
+},
+{
+"key": "0.000005000000000-0.000010000000000",
+"doc_count": 16
+},
+{
+"key": "0.000010000000000-0.001000000000000",
+"doc_count": 1172
+},
+{
+"key": "≥0.001000000000000",
+"doc_count": 13786
+}
+]
+},
+"voxel_physical_size_z": {
+"buckets": [
+{
+"key": "≤0.000000001000000",
+"doc_count": 1
+},
+{
+"key": "0.000000001000000-0.000000010000000",
+"doc_count": 204
+},
+{
+"key": "0.000000010000000-0.000000100000000",
+"doc_count": 840
+},
+{
+"key": "0.000000100000000-0.000000250000000",
+"doc_count": 575
+},
+{
+"key": "0.000000250000000-0.000000500000000",
+"doc_count": 339
+},
+{
+"key": "0.000000500000000-0.000001000000000",
+"doc_count": 131
+},
+{
+"key": "0.000001000000000-0.000005000000000",
+"doc_count": 70
+},
+{
+"key": "0.000005000000000-0.000010000000000",
+"doc_count": 16
+},
+{
+"key": "0.000010000000000-0.001000000000000",
+"doc_count": 32
+},
+{
+"key": "≥0.001000000000000",
+"doc_count": 17608
+}
+]
+}
+},
+"pagination": {
+"page": 1,
+"page_size": 10,
+"total_pages": 31,
+"total_studies": 306,
+"total_studies_is_estimate": true
+}
+}
