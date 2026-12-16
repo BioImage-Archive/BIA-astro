@@ -45,7 +45,7 @@ const hasFileList = Boolean(fileListUrls?.table_view && fileListUrls?.tree_view)
 const browseFilesLink = hasFileList ? "#file_list" : ftpLink;
 
 if (hasFileList) {
-  tableOfContents["Browse All Files"] = "file_list";
+  tableOfContents["Browse and download files"] = "file_list";
 }
 
 const [pdbLinks, emdbLinks] = await buildPDBandEMDBLinks(study);
@@ -155,7 +155,7 @@ const breadcrumbs = [
 ]
 ---
 
-<BaseLayoutWithBreadcrumbs pageTitle={`${study.accession_id}: ${study.title}`} breadcrumbs={breadcrumbs}>
+<BaseLayoutWithBreadcrumbs pageTitle={`${study.accession_id}: ${study.title}`} breadcrumbs={breadcrumbs} isEMPIAR={isEMPIAR}>
     <StudyTitleInfo study_info={study} emdbLinks={emdbLinks} pdbLinks={pdbLinks}/>
 
   <StudyContentsSummary 
@@ -176,7 +176,7 @@ const breadcrumbs = [
           href={browseFilesLink}
           target={hasFileList ? undefined : "_blank"}
           rel={hasFileList ? undefined : "noopener noreferrer"}
-        >{hasFileList ? "Browse all files" : "Browse HTTP"}</a>
+        >{hasFileList ? "Browse and download files" : "Browse HTTP"}</a>
       )}
       {!hasFileList && globusLink && (
         <a

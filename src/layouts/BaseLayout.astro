@@ -1,15 +1,13 @@
 ---
 import "/src/styles/bars_and_sections.css"
 import 'datatables.net';
-
-import DataTable from 'datatables.net-dt';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Navigation from '../components/Navigation.astro';
 import Announcement from "../components/Announcement.astro";
 import { PUBLIC_GTAG } from "astro:env/client";
 import PreviewBanner from "../components/PreviewBanner.astro";
-const { pageTitle } = Astro.props;
+const { pageTitle, isEMPIAR = false } = Astro.props;
 const baseUrl = import.meta.env.BASE_URL;
 ---
 <html lang="en" class="vf-js" style="scroll-padding-top: 48px">
@@ -49,7 +47,7 @@ const baseUrl = import.meta.env.BASE_URL;
     <script defer="defer" src="//ebi.emblstatic.net/web_guidelines/EBI-Framework/v1.4/js/script.js"></script>
 
     <PreviewBanner />
-    <Header />
+    <Header isEMPIAR={isEMPIAR} />
     <Navigation />
     <Announcement />
     <slot />
