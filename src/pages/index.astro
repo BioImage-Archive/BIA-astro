@@ -91,7 +91,9 @@ const contactLinks = [
 
 import multiImageStrip from "../assets/bioimage-archive/multi_image_strip.webp";
 import MenuCard from "../components/cards/LandingPageMenuCard.astro";
-import bannerImage from "../assets/bioimage-archive/BioImage-Archive-Hero-Banner.jpg";
+import { getImage } from 'astro:assets';
+import bannerSource from "../assets/bioimage-archive/BioImage-Archive-Hero-Banner.jpg";
+const bannerImage = await getImage({ src: bannerSource, format: 'webp', quality: 80 });
 
 ---
 <MinimalLayout pageTitle="The BioImage Archive">
