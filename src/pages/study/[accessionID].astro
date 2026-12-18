@@ -1,12 +1,13 @@
 ---
 import BaseLayoutWithBreadcrumbs from "../../layouts/BaseLayoutWithBreadcrumbs.astro";
+import RelatedStructures from "../../components/study-page/RelatedStructures.astro";
 import StudyTitleInfo from "../../components/study-page/StudyTitleInfo.astro";
 import StudyContentsSummary from "../../components/study-page/StudyContentsSummary.astro";
 import DatasetInfo from "../../components/DatasetInfo.astro";
 import ViewableImageTable from "../../components/ViewableImageTable.astro";
 import FileListTable from "../../components/FileListTable.astro";
 import Citation from "../../components/Citation.astro";
-import { buildPDBandEMDBLinks, getMetadataValue, multilineTextRender, getFTPandGlobusLinks, formatBytesToHumanSize, getStudyImage, getStudyFromApiByAccession, getAllStudiesFromAPI} from "../../components/SharedJSFunctions.js"
+import { buildPDBandEMDBLinks, buildRelatedStructures, getMetadataValue, multilineTextRender, getFTPandGlobusLinks, formatBytesToHumanSize, getStudyImage, getStudyFromApiByAccession, getAllStudiesFromAPI} from "../../components/SharedJSFunctions.js"
 import { type Study } from "../../components/SharedInterface.astro"
 
 export async function getStaticPaths() {
@@ -48,8 +49,12 @@ if (hasFileList) {
   tableOfContents["Browse and download files"] = "file_list";
 }
 
-const [pdbLinks, emdbLinks] = await buildPDBandEMDBLinks(study);
-if ((!Array.isArray(study.see_also) || study.see_also.length === 0) && !pdbLinks && !emdbLinks) {
+const relatedStructures = await buildRelatedStructures(study);
+const [pdbLinks, emdbLinks] = await buildPDBandEMDBLinks(study, relatedStructures);
+const otherLinkedInformation = (Array.isArray(study.see_also) ? study.see_also : [])
+  .filter((entry) => !["emdb", "pdb"].includes(String(entry.link_type ?? "").toLowerCase()));
+const hasLinkedInformation = otherLinkedInformation.length > 0 || Boolean(pdbLinks || emdbLinks);
+if (!hasLinkedInformation) {
   delete tableOfContents["Linked Information"];
 }
 
@@ -300,15 +305,15 @@ const breadcrumbs = [
 </section>
 
   <hr/>
-  {((Array.isArray(study.see_also) && study.see_also.length > 0) || pdbLinks || emdbLinks) && (
+  {hasLinkedInformation && (
     <section id="linked_information" class="vf-content | embl-grid embl-grid--has-centered-content">
       <div>
         <h2 class="vf-section-header__heading">Linked Information</h2>
       </div>
       <div>
-        <ul>
+        {otherLinkedInformation.length > 0 && <ul>
           {
-            study?.see_also.filter((linkedInfo) => linkedInfo.link_type != "emdb" && linkedInfo.link_type != "pdb").map((linkedInfo) => {
+            otherLinkedInformation.map((linkedInfo) => {
               const { link, link_type, description } = linkedInfo;
               return (
                 <li style={{ fontSize: "inherit", lineHeight: "inherit" }}>
@@ -320,9 +325,8 @@ const breadcrumbs = [
             })
             
           }
-          {pdbLinks && <li style={{ fontSize: "inherit", lineHeight: "inherit" }}>Related PDB entries: <Fragment set:html={pdbLinks} /></li>}
-          {emdbLinks && <li style={{ fontSize: "inherit", lineHeight: "inherit" }}>Related EMDB entries: <Fragment set:html={emdbLinks} /></li>}
-        </ul>
+        </ul>}
+        <RelatedStructures {...relatedStructures} />
       </div>
 
     </section>
