@@ -1,0 +1,45 @@
+---
+const { frontmatter } = Astro.props;
+import HelpNavigation from '../components/HelpNavigation.astro';
+import HelpSearchMenu from '../components/HelpSearchMenu.astro';
+import BaseLayout from './BaseLayout.astro';
+---
+<BaseLayout pageTitle={frontmatter.title}>
+  <section class="embl-grid embl-grid--has-centered-content">
+    <div><HelpNavigation /></div>
+    <div class="vf-content faq-content"><slot /></div>
+    {frontmatter.showSearchRightMenu && <div><HelpSearchMenu /></div>}
+  </section>
+</BaseLayout>
+
+<script>
+  const faqContent = document.querySelector('.faq-content');
+  if (faqContent) {
+    faqContent.querySelectorAll('h4').forEach((question) => {
+      const details = document.createElement('details');
+      const summary = document.createElement('summary');
+      summary.innerHTML = question.innerHTML;
+      details.className = 'faq-item';
+      details.append(summary);
+      let next = question.nextElementSibling;
+      while (next && next.tagName !== 'H4' && next.tagName !== 'H3') {
+        const answer = next;
+        next = next.nextElementSibling;
+        details.append(answer);
+      }
+      question.replaceWith(details);
+    });
+  }
+</script>
+
+<style>
+  :global(.faq-content .faq-item) { margin-block: 1rem; border-block: 1px solid var(--vf-color--grey--light, #d3d3d3); }
+  :global(.faq-content .faq-item summary) { cursor: pointer; padding: 1rem 2.5rem 1rem 0; font-size: 1.25rem; font-weight: 600; position: relative; list-style: none; }
+  :global(.faq-content .faq-item summary::-webkit-details-marker) { display: none; }
+  :global(.faq-content .faq-item summary::after) { content: '+'; position: absolute; right: 0.5rem; font-size: 1.5rem; line-height: 1; }
+  :global(.faq-content .faq-item[open] summary::after) { content: '−'; }
+  :global(.faq-content .faq-item > :not(summary)) { margin-inline: 0; }
+  :global(.faq-content .faq-item > :not(summary):first-of-type) { margin-top: 0.75rem; }
+  :global(.faq-content .faq-item > :last-child) { margin-bottom: 1rem; }
+  :global(.faq-content > h3) { margin-top: 0 !important; padding-top: 3rem !important; }
+</style>

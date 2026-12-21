@@ -1,6 +1,6 @@
 ---
 title: FAQs
-layout: ../../layouts/HelpLayout.astro
+layout: ../../layouts/FaqLayout.astro
 ---
 
 ## Frequently asked questions
@@ -15,9 +15,14 @@ The BioImage Archive is a new public data resource at [EMBL-EBI](http://www.ebi.
 
 A central archive promotes open data, provides reference data for the research community and allows for new scientific discoveries to be made with existing data across all imaging modalities and accelerates the development of new and improved image-analysis methods.
 
-#### How do I access the BioImage Archive?
+#### How do I access publicly available BioImage Archive data?
 
-All publically available data in the BioImage Archive are accessible via [https://www.ebi.ac.uk/biostudies/BioImages/studies](https://www.ebi.ac.uk/biostudies/BioImages/studies). Data that are not yet public (e.g., with 'hold until published' status) can be accessed if you have the correct login credentials.
+Public BioImage Archive data submitted through BioStudies can be accessed [here](https://www.ebi.ac.uk/biostudies/BioImages/studies).
+
+The [BioImage Archive beta website](https://beta.bioimagearchive.org/) provides access to most of this BioStudies content, as well as:
+
+- Public data submitted through the new BioImage Archive submission system, which is currently under development. 
+- Public data being ingested from the [EMPIAR](https://www.ebi.ac.uk/empiar/) database.
 
 #### How do I stay in touch with developments?
 
@@ -39,11 +44,17 @@ No, both deposition of data to the Archive, and data access are free of charge.
 
 #### What image formats does the BioImage Archive support? 
 
-The BioImage Archive accepts all image data formats, although [formats that are understood by the Bio-Formats library](https://docs.openmicroscopy.org/bio-formats/latest/supported-formats.html), are preferable.
+The BioImage Archive accepts all image data formats, although open-source file formats and [formats that are understood by the Bio-Formats library](https://docs.openmicroscopy.org/bio-formats/latest/supported-formats.html), are preferable. Data formats that are not supported by the Bioformats library cannot be converted into OME-Zarr format for [visualisation](https://beta.bioimagearchive.org/bioimage-archive/images) in this website.
 
-#### What is the best way to submit large volumes of information?
+#### Can you have multi-user accounts?
 
-We recommend [Aspera](https://asperasoft.com/) transfer for medium to large (10 GiB+) volumes of data.
+No, you can’t. Each account has one associated email and password. If you need multiple users uploading data for a large submission, please contact the BIA team.
+
+#### Can I submit large datasets of >10Tb and what is the best way to do it?
+
+Yes, you can, but you need to contact the BIA team in advance as arrangements might be needed from our side. Because we have an individual file size limit of 2Tb, you can consider submitting your data in multiple chunks and/or zipping it. Just remember to update your file list(s) everytime you resubmit.
+
+We also recommend [Aspera](https://asperasoft.com/) transfer for medium to large (10 GiB+) volumes of data.
 
 #### How do I receive a BioImage Archive accession number?
 
@@ -53,7 +64,7 @@ Accession numbers are assigned during the submission process, and do not change 
 
 Accession numbers are assigned after data are uploaded and the submission processed finalised. For small datasets, this can be a same day process, however for larger data volumes it will depend on transfer speeds (see above).
 
-#### Do you assign Digital Object Identifiers (DOIs)? ####
+#### Do you assign Digital Object Identifiers (DOIs)? 
 
 Yes, DOIs are assigned automatically for new submissions. For old submissions, please [email us](mailto:bioimage-archive@ebi.ac.uk) to request a DOI.
 
@@ -65,6 +76,14 @@ Yes. When you submit your data, you can choose a release date. Until that date, 
 
 Yes. You can edit the publication field of your dataset's metadata to add a publication, for example if your initial publication was a preprint.
 
+#### Can I change my release date?
+
+Yes, you can, if the study is not released yet. You can bring the release date closer, push it further in the future or set it to the current date.
+
+#### Can I rename files and/or folders once these have been uploaded, and the submission is (or isn’t) public?
+
+You can’t rename files or folders through the submission tool. You can rename folders and files via the FTP route e.g. using FileZilla. The other alternative is to upload renamed files to replace the old ones. If you cannot do it via ftp and do not want to upload the files again, please contact the BIA team for help. Please remember that you need to update your filelist if you rename your files or folders, and re-submit for the changes to take effect.
+
 #### How should I acknowledge my funder when submitting data?
 
 Our submission template includes form elements in which you can acknowledge funding for your data. For Horizon Europe grants, please ensure to include the following information:
@@ -73,6 +92,16 @@ Our submission template includes form elements in which you can acknowledge fund
 * Project name
 * Project acronym
 * Grant PID
+
+#### Can I have more than one REMBI component (e.g. study component, biosample etc) or annotation component in my BioImage archive submission?
+Yes, you can have as many REMBI or annotation components as you require. To add more components using the web submission tool, navigate to the plus (+) icon at the very bottom of the screen, click and select the component you want to add.
+
+#### I have more than one imaging modalities in my study, is there any recommendation on how to organise my data into REMBI components?
+
+Yes, there are examples on how to organise your data into the REMBI components in the [‘Study Component Guidance’ page](https://www.ebi.ac.uk/bioimage-archive/rembi-help-examples/). 
+
+#### I am submitting a biodiversity study with hundreds of samples, should I create the same amount of biosample components?
+Since it will take a considerable amount of time to create that many biosamples in the web submission tool, we recommend creating one biosample with a brief description, and to specify the biosample corresponding to each image, in the file list. This should be done by adding columns such as organism name, taxon and biological entity to the file list. Please use [NCBI taxon](https://www.ncbi.nlm.nih.gov/datasets/taxonomy/) id for the organism taxon. 
 
 ### Citation and ORCIDs
 
@@ -100,13 +129,13 @@ Data depositors can include their ORCIDs in contact details; these will be searc
 
 ### Searching the Bioimage Archive
 
-#### Can I search by publication/ accession/ study/ area of interest? 
+#### Can I search by accession, organism, author, or imaging modality?
 
-Yes, search by any metadata field is possible. Include multi-word phrases in double quotes; see [more information on search capabilities](/bioimage-archive/help/search).
+Yes. You can search using a range of metadata fields, including accession, organism, author, and imaging modality. You can search for either studies (entries) or individual images. See [the search help page](https://beta.bioimagearchive.org/bioimage-archive/help/search) for more information.
 
-#### How do I browse available datasets? 
+#### How do I browse available data? 
 
-You can browse datasets [here](https://www.ebi.ac.uk/biostudies/BioImages/studies).
+You can browse studies [here](https://beta.bioimagearchive.org/bioimage-archive/studies) and images [here](https://beta.bioimagearchive.org/bioimage-archive/images).
 
 #### How do I link to a dataset? 
 
@@ -123,7 +152,7 @@ To learn the uri of a file in a submission, go to the webpage for that submissio
 
 #### What is the easiest way to download large data volumes from the BioImage Archive?
 
-For general help with downloading see [downloading section of Biostudies help page](https://www.ebi.ac.uk/biostudies/help#download) or [downloading data section on BioImage Archive help page](/bioimage-archive/help/downloading-data). [Aspera](https://asperasoft.com/) transfers are supported, and are particularly useful for large data volumes.
+For general help with downloading see [downloading data help page](https://beta.bioimagearchive.org/bioimage-archive/help/downloading-data). [Globus](https://www.globus.org/) transfers are supported, and are particularly useful for large data volumes.
 
 #### Under what license(s) is the BioImage Archive data available?
 
@@ -131,7 +160,9 @@ Some accessions have individual licenses - these are explicitly stated on the pa
 
 #### What image data formats do you support for downloading?
 
-The BioImage Archive does not currently provide format transformations, so users can download data in the same formats as used by data depositors.
+Users can download data in the original formats deposited by submitters using Globus, HTTP, or BioFile Finder.
+
+A subset of images is also available in OME-Zarr format through this website. For details, see the [download instructions](https://beta.bioimagearchive.org/bioimage-archive/help/downloading-data) in the Help section. 
 
 #### How can the BioImage Archive support archiving of data that is in my community-specific value-added data resource? 
 
