@@ -15,16 +15,14 @@ The BioImage Archive is a new public data resource at [EMBL-EBI](http://www.ebi.
 
 A central archive promotes open data, provides reference data for the research community and allows for new scientific discoveries to be made with existing data across all imaging modalities and accelerates the development of new and improved image-analysis methods.
 
-#### How do I access the BioImage Archive?
+#### How do I access publicly available BioImage Archive data?
 
 Public BioImage Archive data submitted through BioStudies can be accessed [here](https://www.ebi.ac.uk/biostudies/BioImages/studies).
 
 The [BioImage Archive beta website](https://beta.bioimagearchive.org/) provides access to most of this BioStudies content, as well as:
 
-- data submitted through the new BioImage Archive submission system, which is currently under development. 
-- data being ingested from the [EMPIAR](https://www.ebi.ac.uk/empiar/) database.
-
-Data marked as not yet public—for example, data with a “hold until published” status—can be accessed only by users with the appropriate login credentials.
+- Public data submitted through the new BioImage Archive submission system, which is currently under development. 
+- Public data being ingested from the [EMPIAR](https://www.ebi.ac.uk/empiar/) database.
 
 #### How do I stay in touch with developments?
 
