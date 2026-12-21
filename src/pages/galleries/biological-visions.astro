@@ -17,6 +17,9 @@ const studiesEntries = await Promise.all(
     <div class="biological-visions-gallery">
         <BrowseDatasetHeading heading={collection.title} subheading={collection.subtitle}>
             <p class="vf-hero__text" slot="body_text">{collection.description}</p>
+            <p class="vf-hero__text contribute-prompt" slot="body_text">
+                <button type="button" class="contribute-link" data-open-contribute>How to contribute</button>
+            </p>
         </BrowseDatasetHeading>
         <section class="vf-card-container vf-card-container__col-3" style="--vf-card__image--aspect-ratio: 16 / 9;">
             <div class="vf-card-container__inner">
@@ -26,6 +29,28 @@ const studiesEntries = await Promise.all(
     </div>
     
 </BaseLayout>
+
+<dialog class="contribute-dialog" data-contribute-dialog>
+    <button type="button" class="contribute-dialog__close" data-close-contribute aria-label="Close">×</button>
+    <p>
+        If you run an image competition or have award-winning images that you would like to share in the gallery, get in touch at
+        <a href="mailto:bioimage-archive@ebi.ac.uk" title="mailto:bioimage-archive@ebi.ac.uk">bioimage-archive@ebi.ac.uk</a>
+    </p>
+</dialog>
+
+<script>
+    const contributeDialog = document.querySelector('[data-contribute-dialog]');
+    const openContribute = document.querySelector('[data-open-contribute]');
+    const closeContribute = document.querySelector('[data-close-contribute]');
+
+    if (contributeDialog instanceof HTMLDialogElement && openContribute && closeContribute) {
+        openContribute.addEventListener('click', () => contributeDialog.showModal());
+        closeContribute.addEventListener('click', () => contributeDialog.close());
+        contributeDialog.addEventListener('click', (event) => {
+            if (event.target === contributeDialog) contributeDialog.close();
+        });
+    }
+</script>
 <style>
     :global(.vf-intro__heading),
     :global(.vf-intro__subheading) {
@@ -41,6 +66,39 @@ const studiesEntries = await Promise.all(
     }
     .biological-visions-gallery :global(*){
         color: white;
+    }
+
+    .contribute-link {
+        padding: 0;
+        border: 0;
+        background: none;
+        color: white;
+        text-decoration: underline;
+        cursor: pointer;
+        font: inherit;
+    }
+
+    :global(.contribute-prompt) { margin-top: 2rem; }
+
+    .contribute-dialog {
+        max-width: 30rem;
+        padding: 2rem;
+        color: white;
+        background: #343836;
+        border: 0;
+        border-radius: 0.25rem;
+    }
+
+    .contribute-dialog::backdrop { background: rgb(0 0 0 / 65%); }
+    .contribute-dialog a { color: white; }
+
+    .contribute-dialog__close {
+        float: right;
+        border: 0;
+        background: none;
+        color: white;
+        font-size: 1.5rem;
+        cursor: pointer;
     }
 
 </style>
