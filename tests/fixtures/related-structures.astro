@@ -1,0 +1,11 @@
+---
+import { buildPDBandEMDBLinks, buildRelatedStructures } from '../../src/components/SharedJSFunctions.js';
+import StructuresTable from '../../src/components/study-page/RelatedStructures.astro';
+import StudyTitleInfo from '../../src/components/study-page/StudyTitleInfo.astro';
+
+const relatedStructures = await buildRelatedStructures(Astro.props.study);
+const [pdbLinks, emdbLinks] = await buildPDBandEMDBLinks(Astro.props.study, relatedStructures);
+---
+{Astro.props.header ? (
+  <StudyTitleInfo study_info={Astro.props.study} pdbLinks={pdbLinks} emdbLinks={emdbLinks} />
+) : <StructuresTable {...relatedStructures} />}

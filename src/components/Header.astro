@@ -1,17 +1,21 @@
 ---
 import biaLogo from "../assets/bioimage-archive/BIA_new_logo.png"
-import bannerImage from "../assets/bioimage-archive/BioImage-Archive-Hero-Banner.jpg";
+import { getImage } from 'astro:assets';
+import bannerSource from "../assets/bioimage-archive/BioImage-Archive-Hero-Banner.jpg";
+import empiarBannerImage from "../assets/bioimage-archive/empiar_local_banner.jpg";
 import SearchBar from "../components/search/SearchBar.astro";
 import { PUBLIC_WEBSITE_STATE } from "astro:env/client";
 
 const state = PUBLIC_WEBSITE_STATE === "DEV"? "Alpha": "Beta";
+const { isEMPIAR = false } = Astro.props;
+const bannerImage = await getImage({ src: bannerSource, format: 'webp', quality: 80 });
 
 ---
 
 <header>
   <section 
     class="vf-hero vf-hero--800 vf-hero--search | vf-u-fullbleed"
-    style={`background-image: url('${bannerImage.src}');`}>
+    style={`background-image: url('${isEMPIAR ? empiarBannerImage.src : bannerImage.src}');`}>
         <div class="vf-hero__content | vf-box | vf-stack vf-stack--400">
             <section style="display: flex; gap: 10px;">
                 <div>

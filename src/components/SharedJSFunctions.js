@@ -709,9 +709,9 @@ function buildEMDBThumbnailURL(emdbNumber) {
 
 function formatEMDBUnits(units) {
   if (!units || units === "Å" || units === "Å") {
-    return "&#x212B;";
+    return "Å";
   }
-  return escapeHtml(units);
+  return units;
 }
 
 function getEMDBResolution(emdbEntry) {
@@ -877,9 +877,45 @@ export function getRelatedEntryLinks(study, linkType) {
   return getRelatedEntries(study, linkType).map(({ accession }) => accession);
 }
 
-export async function buildPDBandEMDBLinks(study){
+export async function buildRelatedStructures(study) {
+  const pdbEntry = (accession) => ({
+    accession,
+    href: `https://www.ebi.ac.uk/pdbe/entry/pdb/${accession}`,
+  });
+  const emdbEntries = await Promise.all(getRelatedEntries(study, "emdb").map(async ({ accession }) => {
+    let metadata = null;
+    try {
+      const response = await fetch(`https://www.ebi.ac.uk/emdb/api/entry/EMD-${accession}`, {
+        signal: AbortSignal.timeout(8000),
+      });
+      if (response.ok) metadata = await response.json();
+    } catch (error) {
+      console.warn(`Failed to fetch EMDB metadata for EMD-${accession}`, error);
+    }
+    const associationAvailable = Boolean(metadata?.emdb_id);
+    const pdbEntries = uniqueRelatedEntries(asArray(metadata?.crossreferences?.pdb_list?.pdb_reference)
+      .map((reference) => normalisePDBAccession(reference?.pdb_id))
+      .filter(Boolean)
+      .map(pdbEntry));
+    return {
+      accession: `EMD-${accession}`,
+      href: `https://www.ebi.ac.uk/emdb/EMD-${accession}`,
+      thumbnailURL: buildEMDBThumbnailURL(accession),
+      resolution: getEMDBResolution(metadata),
+      associationAvailable,
+      pdbEntries,
+    };
+  }));
+  const associatedPDBs = new Set(emdbEntries.flatMap((entry) => entry.pdbEntries.map(({ accession }) => accession)));
+  const additionalPDBEntries = getRelatedEntries(study, "pdb")
+    .filter(({ accession }) => !associatedPDBs.has(accession))
+    .map(({ accession }) => pdbEntry(accession));
+  return { emdbEntries, additionalPDBEntries };
+}
+
+
+export async function buildPDBandEMDBLinks(study, relatedStructures){
   const studyPDBLinks = getRelatedEntries(study, "pdb");
-  const studyEMDBLinks = getRelatedEntries(study, "emdb");
 
   const pdbLinks = studyPDBLinks.length > 0
     ? studyPDBLinks.map(({ accession, href }) => buildRelatedEntryPreviewLink({
@@ -890,25 +926,19 @@ export async function buildPDBandEMDBLinks(study){
     })).join(", ")
     : null;
 
-  const emdbEntries = await Promise.all(studyEMDBLinks.map(async ({ accession, href }) => ({
-    accession,
-    href,
-    metadata: await getFromAPI(`https://www.ebi.ac.uk/emdb/api/entry/EMD-${accession}`),
-  })));
+  const { emdbEntries } = relatedStructures ?? await buildRelatedStructures(study);
 
   const emdbLinks = emdbEntries.length > 0
-    ? emdbEntries.map(({ accession, href, metadata }) => {
-      const displayAccession = `EMD-${accession}`;
-      const resolution = getEMDBResolution(metadata);
+    ? emdbEntries.map(({ accession, href, thumbnailURL, resolution }) => {
       return buildRelatedEntryPreviewLink({
-        accession: displayAccession,
+        accession,
         href,
-        thumbnailURL: buildEMDBThumbnailURL(accession),
+        thumbnailURL,
         type: "EMDB",
         measurement: resolution ? {
           label: "Resolution",
           value: resolution.value,
-          units: resolution.units,
+          units: escapeHtml(resolution.units),
         } : null,
       });
     }).join(", ")

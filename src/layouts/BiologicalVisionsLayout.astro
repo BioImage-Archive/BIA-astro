@@ -1,7 +1,9 @@
 ---
 import "/src/styles/bars_and_sections.css"
 import biaLogo from "../assets/bioimage-archive/BIA_new_logo.png"
-import bannerImage from "../assets/bioimage-archive/BioImage-Archive-Hero-Banner.jpg";
+import { getImage } from 'astro:assets';
+import bannerSource from "../assets/bioimage-archive/BioImage-Archive-Hero-Banner.jpg";
+const bannerImage = await getImage({ src: bannerSource, format: 'webp', quality: 80 });
 import Breadcrumbs from "../components/Breadcrumbs.astro";
 import { PUBLIC_WEBSITE_STATE } from "astro:env/client";
 import Footer from '../components/Footer.astro';
