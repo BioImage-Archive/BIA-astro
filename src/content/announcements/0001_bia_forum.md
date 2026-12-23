@@ -1,7 +1,5 @@
 ---
-title: BioImage Archive User Forum 2026
+title: "&#127876; Happy Holidays! &#127876;"
 className: "vf-banner vf-banner--alert vf-banner--info"
 ---
-The annual BioImage Archive User Forum will be held virtually on 9th March 2026! Please check here for the 
-<a href="https://docs.google.com/document/d/1stwr2mQID8Kk0dkjYZN2xeDSi1EVbeFKNpxzRk5GdVE/edit?usp=sharing">agenda</a> 
-and register using <a href="https://forms.gle/dvfWDef3ZXX8gP967">this form</a>.
+Between 21 December 2026 and 4 January 2027, BioImage Archive data access and submission services will remain available. However, during this period, our staff will be unable to respond to support requests. We will respond to your queries as soon as possible in the new year.
